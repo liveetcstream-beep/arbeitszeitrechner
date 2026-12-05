@@ -14,13 +14,13 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 
-<!-- ✅ PRIMARY: Stundenlohn Rechner | SECONDARY: Bruttomonatsgehalt umrechnen, 4,35-Faktor & Mindestlohn nach MiLoG -->
+<!-- ✅ PRIMARY: Stundenlohn Rechner | SECONDARY: Bruttomonatsgehalt umrechnen, 13÷3-Faktor & Mindestlohn nach MiLoG -->
 <title>Stundenlohn berechnen: Brutto & Stundenlohn-Rechner</title>
-<meta name="description" content="Stundenlohn berechnen: Aus Bruttogehalt und Wochenstunden den Stundenlohn ermitteln – oder umgekehrt. Mit 4,35-Faktor, Mindestlohn-Check und Jahresgehalt."/>
+<meta name="description" content="Stundenlohn berechnen: Aus Bruttogehalt und Wochenstunden den Stundenlohn ermitteln – oder umgekehrt. Mit 13÷3-Faktor, Mindestlohn-Check und Jahresgehalt."/>
 <link rel="canonical" href="https://arbeitszeitrechner365.de/stundenlohn-rechner"/>
 <meta property="og:locale" content="de_DE"/>
 <meta property="og:title" content="Stundenlohn berechnen: Brutto & Stundenlohn-Rechner"/>
-<meta property="og:description" content="Stundenlohn aus Monatsgehalt berechnen oder Monatsgehalt aus Stundenlohn – mit 4,35-Faktor, Mindestlohn-Check nach MiLoG und Jahresgehalt. Kostenlos, ohne Login."/>
+<meta property="og:description" content="Stundenlohn aus Monatsgehalt berechnen oder Monatsgehalt aus Stundenlohn – mit 13÷3-Faktor, Mindestlohn-Check nach MiLoG und Jahresgehalt. Kostenlos, ohne Login."/>
 <meta property="og:url" content="https://arbeitszeitrechner365.de/stundenlohn-rechner"/>
 <meta property="og:type" content="website"/>
 <meta property="og:image" content="https://arbeitszeitrechner365.de/og-image.jpg"/>
@@ -38,7 +38,7 @@
   "@type": "WebApplication",
   "name": "Stundenlohn Rechner – Stundenlohn aus Monatsgehalt und Monatsgehalt aus Stundenlohn",
   "url": "https://arbeitszeitrechner365.de/stundenlohn-rechner",
-  "description": "Kostenloser Stundenlohn-Rechner für Deutschland: Bruttomonatsgehalt und Wochenstunden in den Stundenlohn umrechnen (Formel: Monatsgehalt geteilt durch Wochenstunden mal 4,35) oder aus dem Stundenlohn das Bruttomonats- und Jahresgehalt ermitteln – inklusive Monatsstunden, Dezimalstunden für DATEV, SAP HCM und Lexware sowie Mindestlohn-Check nach dem Mindestlohngesetz (MiLoG).",
+  "description": "Kostenloser Stundenlohn-Rechner für Deutschland: Bruttomonatsgehalt und Wochenstunden in den Stundenlohn umrechnen (Formel: Monatsgehalt geteilt durch Wochenstunden mal 13 ÷ 3) oder aus dem Stundenlohn das Bruttomonats- und Jahresgehalt ermitteln – inklusive Monatsstunden, Dezimalstunden für DATEV, SAP HCM und Lexware sowie Mindestlohn-Check nach dem Mindestlohngesetz (MiLoG).",
   "applicationCategory": "BusinessApplication",
   "applicationSubCategory": "Hourly Wage Calculator",
   "operatingSystem": "All modern Web Browsers (Desktop, Tablet, iOS, Android)",
@@ -47,9 +47,9 @@
   "softwareVersion": "2026.1",
   "isAccessibleForFree": true,
   "featureList": [
-    "Stundenlohn aus Bruttomonatsgehalt und Wochenstunden (Formel: Monatsgehalt / (Wochenstunden × 4,35))",
+    "Stundenlohn aus Bruttomonatsgehalt und Wochenstunden (Formel: Monatsgehalt / (Wochenstunden × 13 ÷ 3))",
     "Bruttomonatsgehalt und Jahresgehalt aus dem Stundenlohn",
-    "Monatsstunden (Wochenstunden × 4,35) sowie Dezimalstunden und Industrieminuten für DATEV, SAP HCM und Lexware",
+    "Monatsstunden (Wochenstunden × 13 ÷ 3) sowie Dezimalstunden und Industrieminuten für DATEV, SAP HCM und Lexware",
     "Mindestlohn-Check nach dem Mindestlohngesetz (MiLoG): Vergleich mit dem gesetzlichen Mindestlohn von 13,90 Euro pro Stunde (seit 1. Januar 2026)",
     "Minijob-Hinweis: Abgleich mit der Minijob-Grenze von 603 Euro im Monat (2026)",
     "100% DSGVO-konform ohne Registrierung und ohne Server-Datenspeicherung"
@@ -96,7 +96,7 @@
       "@type": "HowToStep",
       "position": 2,
       "name": "Wochenstunden eintragen",
-      "text": "Tragen Sie Ihre vertraglichen Wochenstunden ein, zum Beispiel 40 Stunden bei Vollzeit oder 20 Stunden bei Teilzeit nach dem Teilzeit- und Befristungsgesetz (TzBfG). Der Rechner multipliziert sie mit dem Faktor 4,35 und erhält so Ihre Monatsstunden."
+      "text": "Tragen Sie Ihre vertraglichen Wochenstunden ein, zum Beispiel 40 Stunden bei Vollzeit oder 20 Stunden bei Teilzeit nach dem Teilzeit- und Befristungsgesetz (TzBfG). Der Rechner multipliziert sie mit dem Faktor 13 ÷ 3 (= 4,3333) und erhält so Ihre Monatsstunden."
     },
     {
       "@type": "HowToStep",
@@ -119,13 +119,14 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "dateModified": "2026-12-05",
   "mainEntity": [
     {
       "@type": "Question",
       "name": "Wie berechnet man den Stundenlohn aus dem Monatsgehalt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Teilen Sie Ihr Bruttomonatsgehalt durch Ihre monatlichen Arbeitsstunden. Diese ergeben sich aus Ihren Wochenstunden multipliziert mit dem Faktor 4,35, also den durchschnittlichen Wochen pro Monat. Beispiel: 3.000 Euro geteilt durch 174 Stunden (40 Stunden mal 4,35) ergibt 17,24 Euro pro Stunde. Der Rechner oben führt diese Rechnung für Sie aus."
+        "text": "Berechnen Sie die Monatsstunden (Wochenstunden × 13 ÷ 3) und teilen Sie das Bruttomonatsgehalt durch dieses Ergebnis. Bei 3.500 € und 40 Wochenstunden sind es 20,19 €. Verwenden Sie die vertraglich vereinbarte Wochenarbeitszeit. Wer stattdessen mit dem Faktor 4,35 rechnet, kommt auf 17,24 €."
       }
     },
     {
@@ -133,15 +134,15 @@
       "name": "Wie berechnet man aus dem Stundenlohn das Monatsgehalt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Multiplizieren Sie Ihren Brutto-Stundenlohn mit Ihren Wochenstunden und dem Faktor 4,35. Beispiel: 20 Euro mal 40 Stunden mal 4,35 ergibt 3.480 Euro brutto im Monat. Das Jahresgehalt erhalten Sie, indem Sie das Monatsgehalt mit zwölf multiplizieren – hier also 41.760 Euro. Zuschläge, etwa für Nachtarbeit, kommen gegebenenfalls hinzu."
+        "text": "Multiplizieren Sie Ihren Brutto-Stundenlohn mit Ihren Wochenstunden und dem Faktor 13 ÷ 3. Beispiel: 20 Euro mal 40 Stunden mal 13 ÷ 3 ergibt 3.466,67 Euro brutto im Monat. Das Jahresgehalt erhalten Sie, indem Sie das Monatsgehalt mit zwölf multiplizieren – hier also 41.600 Euro. Zuschläge, etwa für Nachtarbeit, kommen gegebenenfalls hinzu."
       }
     },
     {
       "@type": "Question",
-      "name": "Warum rechnet man mit dem Faktor 4,35?",
+      "name": "Ist der Faktor 4,35 oder 4,3333 richtig?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ein Jahr hat 52 Wochen, geteilt durch zwölf Monate ergibt das durchschnittlich 4,333 Wochen pro Monat. In der Lohnabrechnung hat sich der gerundete Faktor 4,35 durchgesetzt, weil er auch Feiertage und die ungleiche Monatslänge ausgleicht. Er ist in DATEV, SAP HCM und Lexware Standard. Mit 40 Wochenstunden ergeben sich so 174 Monatsstunden."
+        "text": "Einen gesetzlichen Faktor gibt es nicht. Üblich ist der rechnerische Durchschnitt 52 ÷ 12 = 4,3333. 4,35 ist ein gerundeter Kalenderwert, 4,348 der tarifliche Divisor im TVöD. Maßgeblich ist, was Arbeitsvertrag, Tarifvertrag oder Lohnabrechnung vorsehen."
       }
     },
     {
@@ -149,7 +150,7 @@
       "name": "Was ist der gesetzliche Mindestlohn 2026?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Seit dem 1. Januar 2026 beträgt der gesetzliche Mindestlohn 13,90 Euro brutto pro Stunde (§ 1 MiLoG). Ihr Stundenlohn darf nicht darunter liegen, außer es greift eine gesetzliche Ausnahme, etwa für Auszubildende oder Langzeitarbeitslose in den ersten sechs Monaten. Der Rechner prüft Ihren Stundenlohn automatisch gegen diesen Satz und warnt bei Unterschreitung."
+        "text": "Seit dem 1. Januar 2026 beträgt der gesetzliche Mindestlohn 13,90 Euro brutto pro Stunde (§ 1 MiLoG). Ihr Stundenlohn darf nicht darunter liegen, außer es greift eine gesetzliche Ausnahme, etwa für Auszubildende oder Langzeitarbeitslose in den ersten sechs Monaten. Der Rechner prüft Ihren Stundenlohn automatisch gegen diesen Satz und warnt bei Unterschreitung. Ab 1. Januar 2027 beträgt er 14,60 € (Fünfte Mindestlohnanpassungsverordnung)."
       }
     },
     {
@@ -165,7 +166,7 @@
       "name": "Wie viele Stunden darf ich bei einem Minijob höchstens arbeiten?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Das hängt von Ihrem Stundenlohn ab: Die Minijob-Grenze beträgt seit 2026 603 Euro im Monat (zuvor 556 Euro). Bei einem Stundenlohn von 13,90 Euro entspricht das rund 43,4 Stunden im Monat, also etwa zehn Stunden pro Woche. Verdienen Sie mehr pro Stunde, sinkt die zulässige Stundenzahl. Der Minijob-Rechner zeigt Ihnen die genaue Grenze für Ihren Lohn."
+        "text": "Das hängt von Ihrem Stundenlohn ab: Die Minijob-Grenze beträgt seit 2026 603 Euro im Monat (zuvor 556 Euro). Bei einem Stundenlohn von 13,90 Euro entspricht das 43,38 Stunden im Monat, also etwa zehn Stunden pro Woche. Ab 2027 beträgt die Grenze 633 Euro; bei 14,60 Euro Mindestlohn sind das 43,36 Stunden im Monat. Verdienen Sie mehr pro Stunde, sinkt die zulässige Stundenzahl. Der Minijob-Rechner zeigt Ihnen die genaue Grenze für Ihren Lohn."
       }
     },
     {
@@ -173,7 +174,7 @@
       "name": "Was ist der Unterschied zwischen Brutto- und Netto-Stundenlohn?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Der Brutto-Stundenlohn ist der Lohn vor Abzug von Lohnsteuer und Sozialversicherungsbeiträgen – er steht in Ihrem Arbeitsvertrag. Der Netto-Stundenlohn ist das, was nach allen Abzügen je Stunde übrig bleibt. Er hängt von Ihrer Steuerklasse, Ihrem Bundesland, der Krankenkasse und weiteren Faktoren ab. Dieser Rechner arbeitet bewusst mit Bruttowerten, wie die Lohnabrechnung."
+        "text": "Der Brutto-Stundenlohn ist der Lohn vor Abzug von Lohnsteuer und Sozialversicherungsbeiträgen – er steht in Ihrem Arbeitsvertrag. Er ist für die Prüfung des Mindestlohns nach § 1 MiLoG maßgeblich. Der Netto-Stundenlohn ist das, was nach allen Abzügen je Stunde übrig bleibt. Er hängt von Ihrer Steuerklasse, Ihrem Bundesland, der Krankenkasse und weiteren Faktoren ab. Dieser Rechner arbeitet bewusst mit Bruttowerten, wie die Lohnabrechnung. Eine genaue Berechnung ermöglicht der BMF-Lohnsteuerrechner."
       }
     },
     {
@@ -181,7 +182,31 @@
       "name": "Muss mein Arbeitgeber meine Arbeitszeit erfassen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja: Seit dem BAG-Beschluss von September 2022, aufbauend auf dem EuGH-Urteil von 2019, muss der Arbeitgeber Beginn, Ende und Dauer Ihrer täglichen Arbeitszeit systematisch erfassen. Das gilt auch für Teilzeit und Minijobs. Führen Sie Ihre Stunden zusätzlich selbst mit – etwa im Zeitkonto – damit Ihr Stundenlohn und Ihr Monatsgehalt jederzeit nachprüfbar bleiben."
+        "text": "Ja: Das Bundesarbeitsgericht hat mit Beschluss vom 13.09.2022 (1 ABR 22/21) entschieden, dass Arbeitgeber nach § 3 Abs. 2 Nr. 1 ArbSchG verpflichtet sind, ein System zur Erfassung der Arbeitszeit einzuführen. Das gilt auch für Teilzeit und Minijobs. Führen Sie Ihre Stunden zusätzlich selbst mit – etwa im Zeitkonto – damit Ihr Stundenlohn und Ihr Monatsgehalt jederzeit nachprüfbar bleiben."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie viel Brutto bei 18 € Stundenlohn?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bei 40 Wochenstunden 3.120,00 € monatlich und 37.440 € jährlich. Bei 37,5 Stunden sind es 2.925,00 €, bei 30 Stunden 2.340,00 € monatlich."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie viel ist 3.000 € brutto in Stundenlohn?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bei 40 Wochenstunden 17,31 €, bei 39 Stunden 17,75 €, bei 37,5 Stunden 18,46 € und bei 30 Stunden 23,08 €."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was ist der effektive Stundenlohn?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jahresgehalt geteilt durch die tatsächlich geleisteten Stunden. Bei 36.000 € und 1.760 Stunden sind es 20,45 €. Er ist weder der vertragliche Stundenlohn noch ein Nettolohn."
       }
     }
   ]
@@ -458,15 +483,15 @@ details.faq[open] summary::after{content:'−';}
     <div class="trust-bar">
       <div class="t-pill">💶 Stundenlohn aus Monatsgehalt</div>
       <div class="t-pill">📅 Monatsgehalt aus Stundenlohn</div>
-      <div class="t-pill">✖️ 4,35-Faktor (174 Std. bei 40 h)</div>
+      <div class="t-pill">✖️ 13÷3-Faktor (173,33 Std. bei 40 h)</div>
       <div class="t-pill">⚖️ Mindestlohn-Check (MiLoG)</div>
       <div class="t-pill">🇩🇪 Stand: 2026</div>
     </div>
     <h1>Stundenlohn berechnen: <span class="hl">Monatsgehalt &amp; Stundenlohn</span> umrechnen</h1>
-    <p class="hero-sub">Bruttomonatsgehalt und Wochenstunden eingeben – der Rechner ermittelt Ihren Stundenlohn nach der Formel Monatsgehalt geteilt durch (Wochenstunden × 4,35). Oder umgekehrt: Aus Ihrem Stundenlohn berechnet er Ihr Bruttomonats- und Jahresgehalt – inklusive Mindestlohn-Check nach dem Mindestlohngesetz (MiLoG). Kostenlos, ohne Login – alle Daten bleiben in Ihrem Browser.</p>
+    <p class="hero-sub">Bruttomonatsgehalt und Wochenstunden eingeben – der Rechner ermittelt Ihren Stundenlohn nach der Formel Monatsgehalt geteilt durch (Wochenstunden × 13 ÷ 3). Oder umgekehrt: Aus Ihrem Stundenlohn berechnet er Ihr Bruttomonats- und Jahresgehalt – inklusive Mindestlohn-Check nach dem Mindestlohngesetz (MiLoG). Kostenlos, ohne Login – alle Daten bleiben in Ihrem Browser.</p>
     <div class="qa-box">
       <div class="qa-label">Kurze Antwort</div>
-      <p>Der <strong>Stundenlohn</strong> ist Ihr <strong>Bruttolohn je Arbeitsstunde</strong>. Er berechnet sich aus dem <strong>Bruttomonatsgehalt geteilt durch die Monatsstunden</strong> – und die Monatsstunden ergeben sich aus Ihren <strong>Wochenstunden × 4,35</strong>. Beispiel: <strong>3.000 € geteilt durch 174 Stunden</strong> (40 Stunden × 4,35) = <strong>17,24 € pro Stunde</strong>. Umgekehrt gilt: Stundenlohn × Wochenstunden × 4,35 = Monatsgehalt. Der Rechner unten führt beide Rechnungen für Sie aus.</p>
+      <p>Der <strong>Stundenlohn</strong> ist Ihr <strong>Bruttolohn je Arbeitsstunde</strong>. Er berechnet sich aus dem <strong>Bruttomonatsgehalt geteilt durch die Monatsstunden</strong> – und die Monatsstunden ergeben sich aus Ihren <strong>Wochenstunden × 13 ÷ 3</strong>. Beispiel: <strong>3.000 € geteilt durch 173,33 Stunden</strong> (40 Stunden × 13 ÷ 3) = <strong>17,31 € pro Stunde</strong>. Umgekehrt gilt: Stundenlohn × Wochenstunden × 13 ÷ 3 = Monatsgehalt. Der Rechner unten führt beide Rechnungen für Sie aus.</p>
     </div>
   </div>
 </section>
@@ -512,12 +537,12 @@ details.faq[open] summary::after{content:'−';}
           <input type="number" id="s-mindest" value="13.9" min="0.01" step="0.01"/>
         </div>
       </div>
-      <p style="color:rgba(255,255,255,.65);font-size:13.5px;margin-top:14px;">Der Mindestlohn ist mit 13,90 € pro Stunde vorbelegt – dem gesetzlichen Satz seit dem 1. Januar 2026 (§ 1 MiLoG). Er wird regelmäßig angepasst: Prüfen Sie bei älteren Ausdrucken den aktuellen Satz und passen Sie das Feld gegebenenfalls an.</p>
+      <p style="color:rgba(255,255,255,.65);font-size:13.5px;margin-top:14px;">Der Mindestlohn ist mit 13,90 € pro Stunde vorbelegt – dem gesetzlichen Satz seit dem 1. Januar 2026 (§ 1 MiLoG). Ab 1. Januar 2027 gilt 14,60 €. Er wird regelmäßig angepasst: Prüfen Sie bei älteren Ausdrucken den aktuellen Satz und passen Sie das Feld gegebenenfalls an.</p>
       <button class="calc-btn" onclick="calcStundenlohn()">⚡ Stundenlohn berechnen</button>
 
       <div class="res-grid" id="s-results" style="display:none;">
         <div class="res-box hl"><div class="lbl">Stundenlohn (brutto)</div><div class="val" id="r-stundenlohn">–</div></div>
-        <div class="res-box"><div class="lbl">Monatsstunden (Wochenstd. × 4,35)</div><div class="val" id="r-monatsstd">–</div></div>
+        <div class="res-box"><div class="lbl">Monatsstunden (Wochenstd. × 13 ÷ 3)</div><div class="val" id="r-monatsstd">–</div></div>
         <div class="res-box"><div class="lbl">Bruttomonatsgehalt</div><div class="val" id="r-monat">–</div></div>
         <div class="res-box"><div class="lbl">Bruttojahresgehalt (× 12)</div><div class="val" id="r-jahr">–</div></div>
         <div class="res-box"><div class="lbl">Dezimalstunden / Monat</div><div class="val" id="r-dezimal">–</div></div>
@@ -528,7 +553,7 @@ details.faq[open] summary::after{content:'−';}
       <div id="s-status"></div>
 
       <div class="box box-warn" style="background:rgba(232,160,32,.10);border-left:4px solid var(--amber);color:#fde68a;margin-top:20px;">
-        <strong>So rechnet das Tool:</strong> Monatsstunden = Wochenstunden × 4,35 (durchschnittliche Wochen je Monat). Stundenlohn = Bruttomonatsgehalt ÷ Monatsstunden. Monatsgehalt = Stundenlohn × Monatsstunden. Das Jahresgehalt ist das Monatsgehalt × 12 – ohne Sonderzahlungen wie Weihnachts- oder Urlaubsgeld, die in Tarifverträgen (TVöD, TV-L, IG Metall) zusätzlich vereinbart sein können.
+        <strong>So rechnet das Tool:</strong> Monatsstunden = Wochenstunden × 13 ÷ 3 (52 Wochen ÷ 12 Monate). Stundenlohn = Bruttomonatsgehalt ÷ Monatsstunden. Monatsgehalt = Stundenlohn × Monatsstunden. Das Jahresgehalt ist das Monatsgehalt × 12 – ohne Sonderzahlungen wie Weihnachts- oder Urlaubsgeld, die in Tarifverträgen (TVöD, TV-L, IG Metall) zusätzlich vereinbart sein können.
       </div>
     </div>
   </div>
@@ -542,7 +567,7 @@ details.faq[open] summary::after{content:'−';}
 
     <div class="qa-box">
       <div class="qa-label">Definition</div>
-      <p>Der <strong>Stundenlohn</strong> ist der <strong>Bruttoarbeitslohn je geleisteter Arbeitsstunde</strong> – also das Entgelt vor Abzug von Lohnsteuer und Sozialversicherungsbeiträgen, umgerechnet auf eine Stunde. Er steht entweder direkt in Ihrem Arbeitsvertrag oder ergibt sich aus Ihrem Monatsgehalt: <strong>Bruttomonatsgehalt ÷ (Wochenstunden × 4,35) = Stundenlohn</strong>.</p>
+      <p>Der <strong>Stundenlohn</strong> ist der <strong>Bruttoarbeitslohn je geleisteter Arbeitsstunde</strong> – also das Entgelt vor Abzug von Lohnsteuer und Sozialversicherungsbeiträgen, umgerechnet auf eine Stunde. Er steht entweder direkt in Ihrem Arbeitsvertrag oder ergibt sich aus Ihrem Monatsgehalt: <strong>Bruttomonatsgehalt ÷ (Wochenstunden × 13 ÷ 3) = Stundenlohn</strong>.</p>
     </div>
 
     <p>Der Stundenlohn ist die <strong>zentrale Vergleichsgröße</strong> im deutschen Arbeitsleben: An ihm bemisst sich, ob der <strong>gesetzliche Mindestlohn</strong> nach dem <strong>Mindestlohngesetz (MiLoG)</strong> eingehalten wird. Daran knüpfen sich Zuschläge für <strong>Überstunden</strong>, <strong>Nachtarbeit</strong> (§ 6 ArbZG) und <strong>Feiertagsarbeit</strong> an. Und daran entscheidet sich, ob eine Stelle als <strong>Minijob</strong> gilt oder sozialversicherungspflichtig wird. Wer seinen Stundenlohn kennt, kann Gehaltsangebote vergleichen, Abrechnungen prüfen und im Vorstellungsgespräch souverän verhandeln.</p>
@@ -552,31 +577,31 @@ details.faq[open] summary::after{content:'−';}
     </div>
 
     <div class="box box-tip">
-      <strong>Definition: 4,35-Faktor</strong> Der Faktor 4,35 ist die in der Lohnabrechnung übliche Zahl der durchschnittlichen Wochen je Kalendermonat. Rechnerisch wären es 52 Wochen ÷ 12 Monate = 4,333 Wochen; der gerundete Wert 4,35 gleicht die unterschiedlich langen Monate und Feiertage aus und ist in DATEV, SAP HCM und Lexware Standard.
+      <strong>Definition: 13÷3-Faktor</strong> Es gibt keinen gesetzlich vorgeschriebenen Faktor. Der Faktor 13 ÷ 3 (= 4,3333) ergibt sich aus 52 Wochen ÷ 12 Monate und ist der gebräuchliche rechnerische Durchschnitt. Der Wert 4,35 ist ein gerundeter Kalenderwert (365 ÷ 7 ÷ 12 = 4,345), keine Rundung von 4,3333, und gleicht keine Feiertage aus. Maßgeblich ist, was Arbeitsvertrag, Tarifvertrag oder Lohnabrechnung vorsehen.
     </div>
 
     <h2 style="margin-top:40px;">Wie berechnet man den Stundenlohn aus dem Monatsgehalt?</h2>
     <p>Die Rechnung folgt zwei Schritten – genau so rechnet auch das Tool oben:</p>
-    <p><strong>1. Monatsstunden bestimmen.</strong> Multiplizieren Sie Ihre vertraglichen Wochenstunden mit dem Faktor 4,35. Bei 40 Wochenstunden: 40 × 4,35 = <strong>174 Stunden pro Monat</strong>. Bei 30 Wochenstunden: 30 × 4,35 = <strong>130,5 Stunden</strong>.</p>
-    <p><strong>2. Gehalt durch Monatsstunden teilen.</strong> Teilen Sie Ihr Bruttomonatsgehalt durch die Monatsstunden. Bei 3.000 € und 174 Stunden: 3.000 ÷ 174 = <strong>17,24 € pro Stunde</strong>.</p>
+    <p><strong>1. Monatsstunden bestimmen.</strong> Multiplizieren Sie Ihre vertraglichen Wochenstunden mit dem Faktor 13 ÷ 3. Bei 40 Wochenstunden: 40 × 13 ÷ 3 = <strong>173,33 Stunden pro Monat</strong>. Bei 30 Wochenstunden: 30 × 13 ÷ 3 = <strong>130,00 Stunden</strong>.</p>
+    <p><strong>2. Gehalt durch Monatsstunden teilen.</strong> Teilen Sie Ihr Bruttomonatsgehalt durch die Monatsstunden. Bei 3.000 € und 173,33 Stunden: 3.000 ÷ 173,33 = <strong>17,31 € pro Stunde</strong>.</p>
 
     <div class="box box-ok">
-      <strong>Rechenbeispiel – Vollzeit in München:</strong> Sie arbeiten 40 Stunden pro Woche in einem Büro in München (80331) und verdienen 3.000 € brutto im Monat. Monatsstunden: 40 × 4,35 = <strong>174 Stunden</strong>. Stundenlohn: 3.000 ÷ 174 = <strong>17,24 €</strong>. Jahresgehalt: 3.000 × 12 = <strong>36.000 €</strong>. In Dezimalstunden für die Lohnabrechnung: <strong>174,00 Stunden = 17.400 Industrieminuten</strong> – so geben Sie Ihre Monatsstunden in DATEV, SAP HCM oder Lexware ein.
+      <strong>Rechenbeispiel – Vollzeit in München:</strong> Sie arbeiten 40 Stunden pro Woche in einem Büro in München (80331) und verdienen 3.000 € brutto im Monat. Monatsstunden: 40 × 13 ÷ 3 = <strong>173,33 Stunden</strong>. Stundenlohn: 3.000 ÷ 173,33 = <strong>17,31 €</strong>. Jahresgehalt: 3.000 × 12 = <strong>36.000 €</strong>. In Dezimalstunden für die Lohnabrechnung: <strong>173,33 Stunden = 17.333 Industrieminuten</strong> – so geben Sie Ihre Monatsstunden in DATEV, SAP HCM oder Lexware ein.
     </div>
 
     <h3>Warum nicht einfach durch 4 Wochen teilen?</h3>
-    <p><strong>Weil Monate unterschiedlich lang sind.</strong> Ein Monat hat nicht vier, sondern im Schnitt 4,35 Wochen – sonst würden Sie Ihr Gehalt auf zu wenige Stunden verteilen und einen zu hohen Stundenlohn errechnen. Die falsche Rechnung (3.000 ÷ 160 = 18,75 €) täuscht Sie um über 1,50 € pro Stunde. Arbeitgeber, Betriebsräte und Arbeitsgerichte rechnen in Deutschland einheitlich mit dem Faktor 4,35.</p>
+    <p><strong>Weil Monate unterschiedlich lang sind.</strong> Ein Monat hat nicht vier, sondern im Schnitt 13 ÷ 3 = 4,3333 Wochen – sonst würden Sie Ihr Gehalt auf zu wenige Stunden verteilen und einen zu hohen Stundenlohn errechnen. Die falsche Rechnung (3.000 ÷ 160 = 18,75 €) täuscht Sie um 1,44 € pro Stunde. Maßgeblich ist, was in Ihrem Arbeitsvertrag oder Tarifvertrag steht; der gebräuchliche rechnerische Wert ist 13 ÷ 3.</p>
 
     <h2 style="margin-top:40px;">Wie berechnet man aus dem Stundenlohn das Monatsgehalt?</h2>
-    <p><strong>Durch Multiplikation – in umgekehrter Richtung.</strong> Monatsgehalt = Stundenlohn × Wochenstunden × 4,35. Bei einem Stundenlohn von 20 € und 40 Wochenstunden: 20 × 174 = <strong>3.480 € brutto im Monat</strong>. Das Jahresgehalt: 3.480 × 12 = <strong>41.760 €</strong>.</p>
-    <p>Diese Richtung brauchen Sie vor allem bei <strong>Stellenangeboten mit Stundenlohn</strong> – etwa in der Gastronomie, im Einzelhandel, in der Logistik oder bei Zeitarbeit. Rechnen Sie das Angebot immer auf den Monat hoch, bevor Sie unterschreiben: 15 € pro Stunde klingen gut, sind bei 20 Wochenstunden aber nur 15 × 87 = <strong>1.305 € brutto im Monat</strong> – und das liegt deutlich unter dem Mindestlohn-Monatsgehalt einer Vollzeitstelle.</p>
+    <p><strong>Durch Multiplikation – in umgekehrter Richtung.</strong> Monatsgehalt = Stundenlohn × Wochenstunden × 13 ÷ 3. Bei einem Stundenlohn von 20 € und 40 Wochenstunden: 20 × 173,33 = <strong>3.466,67 € brutto im Monat</strong>. Das Jahresgehalt: 3.466,67 × 12 = <strong>41.600 €</strong>.</p>
+    <p>Diese Richtung brauchen Sie vor allem bei <strong>Stellenangeboten mit Stundenlohn</strong> – etwa in der Gastronomie, im Einzelhandel, in der Logistik oder bei Zeitarbeit. Rechnen Sie das Angebot immer auf den Monat hoch, bevor Sie unterschreiben: 15 € pro Stunde klingen gut, sind bei 20 Wochenstunden aber nur 15 × 86,67 = <strong>1.300,00 € brutto im Monat</strong> – und das liegt deutlich unter dem Mindestlohn-Monatsgehalt einer Vollzeitstelle.</p>
 
     <div class="box box-ok">
-      <strong>Rechenbeispiel – Teilzeit in Berlin:</strong> Sie arbeiten 25 Stunden pro Woche in einem Café in Berlin (10115) bei einem Stundenlohn von 16 €. Monatsstunden: 25 × 4,35 = <strong>108,75 Stunden</strong>. Monatsgehalt: 16 × 108,75 = <strong>1.740 € brutto</strong>. Jahresgehalt: 1.740 × 12 = <strong>20.880 €</strong>. Mindestlohn-Check: 16 € liegen über dem gesetzlichen Mindestlohn von 13,90 € – Ihr Lohn ist also zulässig.
+      <strong>Rechenbeispiel – Teilzeit in Berlin:</strong> Sie arbeiten 25 Stunden pro Woche in einem Café in Berlin (10115) bei einem Stundenlohn von 16 €. Monatsstunden: 25 × 13 ÷ 3 = <strong>108,33 Stunden</strong>. Monatsgehalt: 16 × 108,33 = <strong>1.733,33 € brutto</strong>. Jahresgehalt: 1.733,33 × 12 = <strong>20.800 €</strong>. Mindestlohn-Check: 16 € liegen über dem gesetzlichen Mindestlohn von 13,90 € – Ihr Lohn ist also zulässig.
     </div>
 
     <h2 style="margin-top:40px;">Was ist der gesetzliche Mindestlohn 2026?</h2>
-    <p><strong>13,90 € brutto pro Stunde – seit dem 1. Januar 2026.</strong> Das Mindestlohngesetz (MiLoG) sichert seit 2015 jedem Arbeitnehmer in Deutschland einen Mindestlohn je Zeitstunde zu (§ 1 MiLoG); die Höhe wird auf Empfehlung der Mindestlohnkommission per Rechtsverordnung angepasst. Zum 1. Januar 2026 stieg der Satz von 12,82 € auf <strong>13,90 €</strong>; zum 1. Januar 2027 ist bereits die nächste Stufe auf <strong>14,60 €</strong> beschlossen.</p>
+    <p><strong>13,90 € brutto pro Stunde – seit dem 1. Januar 2026.</strong> Das Mindestlohngesetz (MiLoG) sichert seit 2015 jedem Arbeitnehmer in Deutschland einen Mindestlohn je Zeitstunde zu (§ 1 MiLoG i. V. m. der Mindestlohnanpassungsverordnung); die Höhe wird auf Empfehlung der Mindestlohnkommission per Rechtsverordnung angepasst. Zum 1. Januar 2026 stieg der Satz von 12,82 € auf <strong>13,90 €</strong>; zum 1. Januar 2027 ist bereits die nächste Stufe auf <strong>14,60 €</strong> beschlossen.</p>
     <p>Der Mindestlohn gilt für <strong>alle Arbeitnehmer ab 18 Jahren</strong> – Vollzeit, Teilzeit, Minijobs und Leiharbeit. Ausnahmen sind eng begrenzt: <strong>Auszubildende</strong>, <strong>Pflichtpraktikanten</strong>, <strong>Jugendliche unter 18</strong> sowie <strong>Langzeitarbeitslose in den ersten sechs Monaten</strong> nach Arbeitsaufnahme fallen nicht darunter. In einzelnen Branchen mit allgemeinverbindlichen Tarifverträgen können höhere Branchenmindestlöhne gelten – prüfen Sie also immer auch Ihren Tarifvertrag.</p>
 
     <div class="box box-warn">
@@ -584,14 +609,14 @@ details.faq[open] summary::after{content:'−';}
     </div>
 
     <h3>Wie prüfe ich, ob mein Gehalt den Mindestlohn einhält?</h3>
-    <p><strong>Rechnen Sie Ihren effektiven Stundenlohn aus – und vergleichen Sie.</strong> Teilen Sie Ihr tatsächliches Monatsbrutto durch die tatsächlich geleisteten Monatsstunden (inklusive unbezahlter Überstunden!). Liegt das Ergebnis unter 13,90 €, ist der Mindestlohn verletzt – auch dann, wenn auf dem Papier ein höherer Stundenlohn steht. Der Rechner oben zeigt Ihnen zusätzlich das <strong>Mindestlohn-Monatsgehalt</strong> für Ihre Wochenstunden: Bei 40 Stunden sind das 13,90 × 174 = <strong>2.418,60 € brutto</strong>.</p>
+    <p><strong>Rechnen Sie Ihren effektiven Stundenlohn aus – und vergleichen Sie.</strong> Teilen Sie Ihr tatsächliches Monatsbrutto durch die tatsächlich geleisteten Monatsstunden (inklusive unbezahlter Überstunden!). Liegt das Ergebnis unter 13,90 €, ist der Mindestlohn verletzt – auch dann, wenn auf dem Papier ein höherer Stundenlohn steht. Der Rechner oben zeigt Ihnen zusätzlich das <strong>Mindestlohn-Monatsgehalt</strong> für Ihre Wochenstunden: Bei 40 Stunden sind das 13,90 × 173,33 = <strong>2.409,33 € brutto</strong>.</p>
 
     <h2 style="margin-top:40px;">Was gilt bei Teilzeit und Minijob?</h2>
-    <p><strong>Der Stundenlohn bleibt gleich – das Monatsgehalt sinkt anteilig.</strong> Das <strong>Teilzeit- und Befristungsgesetz (TzBfG)</strong> verbietet es, Teilzeitbeschäftigte beim Arbeitsentgelt schlechter zu behandeln als vergleichbare Vollzeitbeschäftigte (§ 4 Abs. 1 TzBfG): Bei 20 statt 40 Wochenstunden erhalten Sie die Hälfte des Vollzeitgehalts – bei gleichem Stundenlohn. Beispiel: 3.000 € bei 40 Stunden entsprechen <strong>1.500 € bei 20 Stunden</strong> (Stundenlohn jeweils 17,24 €).</p>
-    <p>Beim <strong>Minijob</strong> entscheidet der Stundenlohn darüber, wie viele Stunden Sie arbeiten dürfen: Die <strong>Minijob-Grenze</strong> beträgt seit 2026 <strong>603 € im Monat</strong> (zuvor 556 €) und steigt automatisch mit dem Mindestlohn. Bei 13,90 € Stundenlohn sind das 603 ÷ 13,90 = <strong>rund 43,4 Stunden im Monat</strong> – etwa zehn Stunden pro Woche. Liegt Ihr Verdienst darüber, wird die Beschäftigung sozialversicherungspflichtig (Midijob bis 2.000 €). Prüfen Sie Ihre genaue Grenze mit unserem <a href="https://arbeitszeitrechner365.de/minijob-rechner" style="color:var(--navy);font-weight:600;">Minijob-Rechner</a>.</p>
+    <p><strong>Der Stundenlohn bleibt gleich – das Monatsgehalt sinkt anteilig.</strong> Das <strong>Teilzeit- und Befristungsgesetz (TzBfG)</strong> verbietet es, Teilzeitbeschäftigte beim Arbeitsentgelt schlechter zu behandeln als vergleichbare Vollzeitbeschäftigte (§ 4 Abs. 1 TzBfG): Bei 20 statt 40 Wochenstunden erhalten Sie die Hälfte des Vollzeitgehalts – bei gleichem Stundenlohn. Beispiel: 3.000 € bei 40 Stunden entsprechen <strong>1.500 € bei 20 Stunden</strong> (Stundenlohn jeweils 17,31 €).</p>
+    <p>Beim <strong>Minijob</strong> entscheidet der Stundenlohn darüber, wie viele Stunden Sie arbeiten dürfen: Die <strong>Minijob-Grenze</strong> beträgt seit 2026 <strong>603 € im Monat</strong> (zuvor 556 €) und steigt automatisch mit dem Mindestlohn. Bei 13,90 € Stundenlohn sind das 603 ÷ 13,90 = <strong>43,38 Stunden im Monat</strong> — ab 2027 (Grenze 633 €, Mindestlohn 14,60 €) sind es 633 ÷ 14,60 = <strong>43,36 Stunden</strong> – etwa zehn Stunden pro Woche. Liegt Ihr Verdienst darüber, wird die Beschäftigung sozialversicherungspflichtig (Midijob bis 2.000 €). Prüfen Sie Ihre genaue Grenze mit unserem <a href="https://arbeitszeitrechner365.de/minijob-rechner" style="color:var(--navy);font-weight:600;">Minijob-Rechner</a>.</p>
 
     <h2 style="margin-top:40px;">Zählen Überstunden und Zuschläge zum Stundenlohn?</h2>
-    <p><strong>Nein – sie kommen obendrauf.</strong> Ihr vertraglicher Stundenlohn ist der Grundlohn je Arbeitsstunde. <strong>Überstundenzuschläge</strong>, der <strong>Nachtzuschlag</strong> nach § 6 Abs. 5 ArbZG (in der Praxis meist 25 %) und <strong>Feiertagszuschläge</strong> werden zusätzlich gezahlt und erhöhen Ihr effektives Einkommen – ändern aber nicht Ihren Stundenlohn. Wichtig: Auch der Mindestlohn bezieht sich auf den Grundlohn je Stunde; Zuschläge dürfen einen zu niedrigen Grundlohn nicht „auffüllen“.</p>
+    <p><strong>Nein – sie kommen obendrauf.</strong> Ihr vertraglicher Stundenlohn ist der Grundlohn je Arbeitsstunde. <strong>Überstundenzuschläge</strong>, der <strong>Nachtzuschlag</strong> nach § 6 Abs. 5 ArbZG (angemessener Zuschlag oder Freizeitausgleich, in der Praxis häufig 25 bis 30 %) und <strong>Feiertagszuschläge</strong> werden zusätzlich gezahlt und erhöhen Ihr effektives Einkommen – ändern aber nicht Ihren Stundenlohn. Wichtig: Auch der Mindestlohn bezieht sich auf den Grundlohn je Stunde; Zuschläge dürfen einen zu niedrigen Grundlohn nicht „auffüllen“.</p>
     <p>Gerade bei Überstunden lohnt sich die getrennte Rechnung: Erfassen Sie Ihre Mehrarbeit mit dem <a href="https://arbeitszeitrechner365.de/ueberstunden-rechner" style="color:var(--navy);font-weight:600;">Überstunden-Rechner</a> und prüfen Sie, ob Ihr <strong>Zeitkonto</strong> stimmt – unser <a href="https://arbeitszeitrechner365.de/gleitzeit-rechner" style="color:var(--navy);font-weight:600;">Gleitzeit-Rechner</a> hilft bei der Saldenkontrolle. Arbeiten Sie regelmäßig nachts, zeigt Ihnen der <a href="https://arbeitszeitrechner365.de/nachtschicht-rechner" style="color:var(--navy);font-weight:600;">Nachtschicht-Rechner</a>, wie sich Nachtstunden und Nachtzuschlag auf Ihren effektiven Verdienst auswirken.</p>
 
     <div class="box box-tip">
@@ -599,22 +624,22 @@ details.faq[open] summary::after{content:'−';}
     </div>
 
     <h2 style="margin-top:40px;">Welche Rolle spielen Tarifverträge?</h2>
-    <p><strong>Sie legen den Stundenlohn oft genauer fest als das Gesetz.</strong> Im <strong>TVöD</strong> (öffentlicher Dienst Bund und Kommunen) und im <strong>TV-L</strong> (Länder) ergibt sich der Stundenlohn aus dem Tabellenentgelt geteilt durch die tarifliche Monatsarbeitszeit – bei 39 Wochenstunden im TVöD sind das 39 × 4,35 = <strong>169,65 Stunden</strong>. In der <strong>Metall- und Elektroindustrie</strong> gelten die Tarifverträge der <strong>IG Metall</strong> mit eigenen Entgelttabellen und Zuschlagsregelungen. Tarifverträge dürfen den gesetzlichen Mindestlohn nur über-, nie unterschreiten.</p>
-    <p>Auch die <strong>Arbeitszeitgrenzen</strong> kommen aus dem Tarifvertrag oder dem Gesetz: Die werktägliche Arbeitszeit darf <strong>8 Stunden</strong> nicht überschreiten, verlängerbar auf <strong>10 Stunden</strong> bei entsprechendem Ausgleich (§ 3 ArbZG). Nach mehr als 6 Stunden stehen Ihnen mindestens <strong>30 Minuten Pause</strong> zu (§ 4 ArbZG), zwischen zwei Arbeitstagen mindestens <strong>11 Stunden Ruhezeit</strong> (§ 5 Abs. 1 ArbZG). Ihr Stundenlohn ändert sich dadurch nicht – aber Ihre Monatsstunden und damit Ihr Gehalt schon, wenn die tarifliche Wochenarbeitszeit von 40 Stunden abweicht.</p>
+    <p><strong>Sie legen den Stundenlohn oft genauer fest als das Gesetz.</strong> Im <strong>TVöD</strong> (öffentlicher Dienst Bund und Kommunen) und im <strong>TV-L</strong> (Länder) ergibt sich der Stundenlohn aus dem Tabellenentgelt geteilt durch die tarifliche Monatsarbeitszeit – bei 39 Wochenstunden im TVöD sind das 39 × 52 ÷ 12 = <strong>169,0 Stunden</strong> im Durchschnitt; für das Stundenentgelt gilt der tarifliche Divisor 4,348 (§ 24 Abs. 3 TVöD): 39 × 4,348 = <strong>169,57 Stunden</strong>. In der <strong>Metall- und Elektroindustrie</strong> gelten die Tarifverträge der <strong>IG Metall</strong> mit eigenen Entgelttabellen und Zuschlagsregelungen. Tarifverträge dürfen den gesetzlichen Mindestlohn nur über-, nie unterschreiten.</p>
+    <p>Auch die <strong>Arbeitszeitgrenzen</strong> kommen aus dem Tarifvertrag oder dem Gesetz: Die werktägliche Arbeitszeit darf <strong>8 Stunden</strong> nicht überschreiten, verlängerbar auf <strong>10 Stunden</strong> bei entsprechendem Ausgleich (§ 3 ArbZG) — der Durchschnitt von 8 Stunden werktäglich muss innerhalb von 6 Kalendermonaten oder 24 Wochen eingehalten werden. Nach mehr als 6 Stunden stehen Ihnen mindestens <strong>30 Minuten Pause</strong> zu, bei mehr als 9 Stunden mindestens 45 Minuten (§ 4 ArbZG), zwischen zwei Arbeitstagen mindestens <strong>11 Stunden Ruhezeit</strong> (§ 5 Abs. 1 ArbZG). Ihr Stundenlohn ändert sich dadurch nicht – aber Ihre Monatsstunden und damit Ihr Gehalt schon, wenn die tarifliche Wochenarbeitszeit von 40 Stunden abweicht.</p>
 
     <h2 style="margin-top:40px;">Brutto oder netto – womit rechnet man?</h2>
     <p><strong>Immer mit brutto.</strong> Der Stundenlohn im Arbeitsvertrag, in Tarifverträgen und im Mindestlohngesetz ist stets ein <strong>Bruttowert</strong> – also vor Lohnsteuer und Sozialabgaben. Was davon als <strong>Netto</strong> übrig bleibt, hängt von Ihrer Steuerklasse, Ihrem Bundesland (Kirchensteuer!), Ihrer Krankenkasse und weiteren Faktoren ab. Zwei Beschäftigte mit identischem Brutto-Stundenlohn können deshalb sehr unterschiedliche Netto-Stundenlöhne haben.</p>
     <p>Für Gehaltsvergleiche, den Mindestlohn-Check und die Lohnabrechnung zählt ausschließlich brutto – so rechnet auch das Tool oben. Wollen Sie wissen, was Ihnen tatsächlich ausgezahlt wird, brauchen Sie zusätzlich einen Brutto-Netto-Rechner mit Ihren persönlichen Abzugsmerkmalen.</p>
 
     <h2 style="margin-top:40px;">Muss meine Arbeitszeit erfasst werden?</h2>
-    <p><strong>Ja – vom Arbeitgeber, und am besten auch von Ihnen.</strong> Seit dem Grundsatzbeschluss des <strong>Bundesarbeitsgerichts vom September 2022</strong> – aufbauend auf dem <strong>EuGH-Urteil von 2019</strong> – muss der Arbeitgeber <strong>Beginn, Ende und Dauer</strong> der täglichen Arbeitszeit systematisch erfassen, in der Regel elektronisch (DATEV, SAP HCM, Lexware oder ein Zeiterfassungssystem). Das gilt für Vollzeit, Teilzeit und Minijobs gleichermaßen.</p>
+    <p><strong>Ja – vom Arbeitgeber, und am besten auch von Ihnen.</strong> Das Bundesarbeitsgericht hat mit Beschluss vom 13.09.2022 (1 ABR 22/21) entschieden, dass Arbeitgeber nach § 3 Abs. 2 Nr. 1 ArbSchG verpflichtet sind, ein System zur Erfassung der Arbeitszeit einzuführen – aufbauend auf dem <strong>EuGH-Urteil von 2019</strong> muss der Arbeitgeber <strong>Beginn, Ende und Dauer</strong> der täglichen Arbeitszeit systematisch erfassen, in der Regel elektronisch (DATEV, SAP HCM, Lexware oder ein Zeiterfassungssystem). Das gilt für Vollzeit, Teilzeit und Minijobs gleichermaßen.</p>
     <p>Für Sie ist die eigene Dokumentation bares Geld wert: Nur wer seine Stunden kennt, kann prüfen, ob der abgerechnete Stundenlohn stimmt – und ob unbezahlte Überstunden Ihren effektiven Stundenlohn unter den Mindestlohn drücken. Führen Sie Ihre Zeiten monatlich mit, etwa in Ihrem <strong>Zeitkonto</strong>, und gleichen Sie sie mit der Lohnabrechnung ab. Auch <strong>Urlaubstage</strong> wirken sich auf Ihre Monatsstunden aus – der <a href="https://arbeitszeitrechner365.de/urlaubstage-rechner" style="color:var(--navy);font-weight:600;">Urlaubstage-Rechner</a> zeigt Ihnen Ihren Anspruch nach dem Bundesurlaubsgesetz (BUrlG).</p>
 
     <h2 style="margin-top:40px;">Die häufigsten Fehler bei der Stundenlohn-Berechnung</h2>
-    <p><strong>Fehler 1: Durch 4 statt 4,35 teilen.</strong> Der Klassiker – und er schönt den Stundenlohn um fast 9 Prozent. Rechnen Sie immer mit 4,35.</p>
+    <p><strong>Fehler 1: Durch 4 statt 13 ÷ 3 teilen.</strong> Der Klassiker – 3.000 ÷ 160 = 18,75 € statt 17,31 €, also 8,3 % zu viel. Rechnen Sie immer mit 52 ÷ 12 (= 13 ÷ 3).</p>
     <p><strong>Fehler 2: Netto statt brutto einsetzen.</strong> Der Mindestlohn und alle Tarifverträge meinen brutto. Wer sein Nettogehalt durch die Stunden teilt, vergleicht Äpfel mit Birnen.</p>
-    <p><strong>Fehler 3: Unbezahlte Überstunden vergessen.</strong> 3.000 € bei 40 Vertragsstunden sind 17,24 € – bei regelmäßig 45 tatsächlichen Stunden aber nur noch 15,90 €. Erfassen Sie Ihre wirklichen Stunden.</p>
-    <p><strong>Fehler 4: Pausen als Arbeitszeit zählen.</strong> Unbezahlte Pausen nach § 4 ArbZG mindern die bezahlte Zeit nicht – sie gehören aber auch nicht zu den Stunden, die Sie für den Stundenlohn ansetzen dürfen, wenn sie unbezahlt sind. Entscheidend ist, was vertraglich als Arbeitszeit gilt.</p>
+    <p><strong>Fehler 3: Unbezahlte Überstunden vergessen.</strong> 3.000 € bei 40 Vertragsstunden sind 17,31 € – bei regelmäßig 45 tatsächlichen Stunden aber nur noch 15,38 €. Erfassen Sie Ihre wirklichen Stunden.</p>
+    <p><strong>Fehler 4: Pausen als Arbeitszeit zählen.</strong> Ruhepausen nach § 4 ArbZG sind keine Arbeitszeit. Sie sind nur dann bezahlt, wenn das vereinbart ist. Ob die vertraglichen Wochenstunden die Pausen enthalten, steht im Vertrag — entscheidend ist, was vertraglich als Arbeitszeit gilt.</p>
     <p><strong>Fehler 5: Sonderzahlungen einrechnen.</strong> Weihnachts- und Urlaubsgeld erhöhen Ihr Jahreseinkommen, gehören aber nicht in den monatlichen Stundenlohn – es sei denn, Ihr Vertrag rechnet sie ausdrücklich auf zwölf Monate um.</p>
 
     <div class="box box-tip">
@@ -629,6 +654,121 @@ details.faq[open] summary::after{content:'−';}
   </div>
 </section>
 
+<!-- ════ CONTENT: FAKTOR & TABELLEN (Claude-geprüft, 5. Dez 2026) ════ -->
+<section class="section">
+  <div class="container">
+    <span class="eyebrow">Faktor &amp; Tabellen</span>
+    <h2>Ist der Faktor 4,35 oder 4,3333 richtig?</h2>
+    <p>Der Stundenlohn ist der Bruttoarbeitslohn je vergüteter Arbeitsstunde. Um ihn aus einem Monatsgehalt zu berechnen, müssen zunächst die durchschnittlichen Monatsstunden ermittelt werden. Dafür gibt es keinen gesetzlich vorgeschriebenen Faktor. Welcher Wert gilt, richtet sich nach Arbeitsvertrag, Tarifvertrag und der im Betrieb angewandten Berechnung.</p>
+    <p><strong>Faktor 4,3333 (52 ÷ 12 bzw. 13 ÷ 3):</strong> 52 Wochen geteilt durch 12 Monate ergeben 4,3333 Wochen je Monat. Gleichwertig ist 13 ÷ 3. Die Formel lautet: Wochenstunden × 52 ÷ 12. Bei 40 Wochenstunden sind das 173,33 Monatsstunden. Dieser Wert ist der gebräuchliche rechnerische Durchschnitt. Lexware rechnet mit der „173,33-Formel“.</p>
+    <p><strong>Faktor 4,35 (gerundeter Kalenderwert):</strong> 365 Kalendertage ÷ 7 ÷ 12 ergeben rund 4,345 Wochen je Monat, gerundet 4,35. Bei 40 Wochenstunden sind das 174 Monatsstunden. Das ist keine Rundung des Faktors 4,3333, sondern eine andere Herleitung. Der Wert ist in der Praxis verbreitet und kann vertraglich vereinbart sein.</p>
+    <p><strong>Faktor 4,348 (tariflicher Divisor):</strong> Im TVöD (und TV-L) wird nach § 24 Abs. 3 das 4,348-Fache der regelmäßigen wöchentlichen Arbeitszeit als Divisor verwendet. 4,348 entspricht 365,25 ÷ 7 ÷ 12. Bei 39 Wochenstunden ergeben sich 169,57 Monatsstunden. Für tariflich Beschäftigte gilt der Tarifvertrag.</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Faktor</th><th>Herleitung</th><th>Monatsstunden bei 40 h</th><th>Stundenlohn bei 3.000 €</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>4,35</td><td>Gerundeter Kalenderwert (365 ÷ 7 ÷ 12)</td><td>174,00</td><td>17,24 €</td></tr>
+          <tr class="highlight"><td>4,3333</td><td>52 ÷ 12 bzw. 13 ÷ 3</td><td>173,33</td><td>17,31 €</td></tr>
+          <tr><td>4,33</td><td>Auf zwei Stellen gerundeter 52-Wochen-Faktor</td><td>173,20</td><td>17,32 €</td></tr>
+          <tr><td>4,348</td><td>Tariflicher Divisor (TVöD/TV-L)</td><td>173,92</td><td>17,25 €</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Welcher Faktor ist für Ihre Berechnung richtig?</h3>
+    <p>Maßgeblich ist zuerst, was Arbeitsvertrag, Tarifvertrag oder Ihre Lohnabrechnung vorsehen. Fehlt eine Regelung, ist 52 ÷ 12 (= 13 ÷ 3) der gebräuchlichste Ansatz, und diese Seite rechnet damit. Wer stattdessen mit 4,35 rechnet, erhält bei gleichem Gehalt und gleicher Wochenarbeitszeit einen um rund 0,4 % niedrigeren Stundenlohn, weil mehr Monatsstunden angesetzt werden.</p>
+
+    <h2 style="margin-top:40px;">Wie rechne ich den Stundenlohn richtig aus?</h2>
+    <p>Sie benötigen Ihr monatliches Bruttogehalt und die vertraglich vereinbarte Wochenarbeitszeit.</p>
+    <p><strong>Schritt 1:</strong> Monatsstunden = Wochenstunden × 13 ÷ 3. Bei 40 Stunden: 40 × 13 ÷ 3 = 173,33.</p>
+    <p><strong>Schritt 2:</strong> Stundenlohn = Monatsbrutto ÷ Monatsstunden.</p>
+    <p>In einer Formel: Stundenlohn = 3 × Monatsbrutto ÷ (Wochenstunden × 13).</p>
+    <p>Beispiele: 3.500 € bei 40 Wochenstunden: 20,19 €. 2.500 € bei 40 Wochenstunden: 14,42 €. 50.000 € Jahresgehalt bei 40 Wochenstunden: 50.000 € ÷ 2.080 Jahresstunden = 24,04 €.</p>
+    <p>Verwenden Sie das Bruttogehalt und die vertraglich vereinbarten Wochenstunden, nicht die tatsächlich geleisteten. Überstunden und Fehlzeiten müssen gesondert betrachtet werden. Ein Beispiel: 3.000 € bei 45 tatsächlichen statt 40 Vertragsstunden ergeben 3.000 € ÷ 195 = 15,38 € statt 17,31 €.</p>
+
+    <h2 style="margin-top:40px;">Wie viel ist 3.000 € brutto in Stundenlohn?</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Wochenstunden</th><th>Stundenlohn</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>20 Stunden</td><td>34,62 €</td></tr>
+          <tr><td>30 Stunden</td><td>23,08 €</td></tr>
+          <tr><td>35 Stunden</td><td>19,78 €</td></tr>
+          <tr><td>37,5 Stunden</td><td>18,46 €</td></tr>
+          <tr><td>39 Stunden</td><td>17,75 €</td></tr>
+          <tr class="highlight"><td>40 Stunden</td><td>17,31 €</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Bei 40 Stunden sind es 17,31 € brutto je Stunde, bei 30 Stunden 23,08 €. Derselbe Betrag ist bei weniger Wochenstunden ein höherer Stundenlohn. Vergleichen Sie Jobangebote deshalb immer unter Berücksichtigung der Arbeitszeit.</p>
+
+    <h2 style="margin-top:40px;">Wie viel Brutto bei 18 € Stundenlohn?</h2>
+    <p>Monatsbrutto = Stundenlohn × Wochenstunden × 13 ÷ 3. Jahresbrutto = Monatsbrutto × 12.</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Wochenstunden</th><th>Monatsbrutto</th><th>Jahresbrutto</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>20 Stunden</td><td>1.560,00 €</td><td>18.720 €</td></tr>
+          <tr><td>25 Stunden</td><td>1.950,00 €</td><td>23.400 €</td></tr>
+          <tr><td>30 Stunden</td><td>2.340,00 €</td><td>28.080 €</td></tr>
+          <tr><td>35 Stunden</td><td>2.730,00 €</td><td>32.760 €</td></tr>
+          <tr><td>37,5 Stunden</td><td>2.925,00 €</td><td>35.100 €</td></tr>
+          <tr><td>39 Stunden</td><td>3.042,00 €</td><td>36.504 €</td></tr>
+          <tr class="highlight"><td>40 Stunden</td><td>3.120,00 €</td><td>37.440 €</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Bei 40 Stunden sind es 3.120,00 € monatlich beziehungsweise 37.440 € jährlich, bei 30 Stunden 2.340,00 €. Berücksichtigt ist nur der regelmäßige Bruttoarbeitslohn. Für Nachtarbeit schreibt § 6 Abs. 5 ArbZG einen angemessenen Zuschlag oder bezahlte freie Tage vor, sofern kein Tarifvertrag etwas anderes regelt. Zuschläge für Sonntags- und Feiertagsarbeit richten sich nach Vertrag oder Tarif.</p>
+
+    <h2 style="margin-top:40px;">Monatsgehalt in Stundenlohn umrechnen</h2>
+    <p>Alle Werte beruhen auf dem Faktor 52 ÷ 12.</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Bruttomonatsgehalt</th><th>30 Stunden</th><th>35 Stunden</th><th>40 Stunden</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>2.000 €</td><td>15,38 €</td><td>13,19 €</td><td>11,54 €</td></tr>
+          <tr><td>2.500 €</td><td>19,23 €</td><td>16,48 €</td><td>14,42 €</td></tr>
+          <tr><td>3.000 €</td><td>23,08 €</td><td>19,78 €</td><td>17,31 €</td></tr>
+          <tr><td>3.500 €</td><td>26,92 €</td><td>23,08 €</td><td>20,19 €</td></tr>
+          <tr><td>4.000 €</td><td>30,77 €</td><td>26,37 €</td><td>23,08 €</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Für andere Werte nutzen Sie den Stundenlohn-Rechner oben auf dieser Seite.</p>
+
+    <h2 style="margin-top:40px;">Was ist der effektive Stundenlohn?</h2>
+    <p>Der effektive Stundenlohn zeigt, was jede tatsächlich gearbeitete Stunde im Verhältnis zum Jahresgehalt wert ist. Bezahlte Abwesenheit wie Urlaub und Feiertage zählt dabei nicht als geleistete Arbeit.</p>
+    <p><strong>Effektiver Stundenlohn = Jahresgehalt ÷ tatsächlich geleistete Stunden</strong></p>
+    <p>Beispiel (Annahmen: 40 h/Woche, 30 Urlaubstage, 10 Feiertage auf Arbeitstagen, keine Krankheitstage): Jahresgehalt: 3.000 € × 12 = 36.000 €. Rechnerische Jahresstunden: 40 × 52 = 2.080. Abwesenheit: 40 Tage × 8 Stunden = 320 Stunden. Tatsächlich geleistete Stunden: 2.080 − 320 = 1.760. 36.000 € ÷ 1.760 = 20,45 €.</p>
+    <p>Unbezahlte Überstunden erhöhen die tatsächlich geleisteten Stunden und senken den effektiven Stundenlohn. Dokumentieren Sie deshalb Ihre Arbeitszeit. Das Bundesarbeitsgericht hat mit Beschluss vom 13.09.2022 (1 ABR 22/21) entschieden, dass Arbeitgeber nach § 3 Abs. 2 Nr. 1 ArbSchG verpflichtet sind, ein System zur Erfassung der Arbeitszeit einzuführen. Der effektive Stundenlohn ist weder der vertragliche Stundenlohn noch ein Nettolohn.</p>
+
+    <h2 style="margin-top:40px;">Stundensatz berechnen: Unterschied zum Stundenlohn</h2>
+    <p>Der Stundenlohn ist der Bruttoarbeitslohn, den Arbeitnehmerinnen und Arbeitnehmer für ihre Arbeitsleistung erhalten. Er wird normalerweise im Arbeitsvertrag oder durch einen geltenden Tarifvertrag festgelegt.</p>
+    <p>Der Stundensatz bezeichnet dagegen den Betrag, den Selbstständige und Freiberufler ihren Kunden für eine abrechenbare Arbeitsstunde berechnen. Um einen solchen Stundensatz zu berechnen, wird das gewünschte monatliche Einkommen auf die voraussichtlich abrechenbaren Stunden verteilt. Zusätzlich müssen Betriebskosten, Versicherungen, Altersvorsorge, Steuern und ein angemessener Gewinn berücksichtigt werden.</p>
+    <p>Entscheidend ist, dass Selbstständige nicht jede tatsächlich gearbeitete Stunde abrechnen können. Verwaltungsaufgaben, Kundengewinnung, Buchhaltung und Urlaub müssen ebenfalls finanziert werden. Deshalb lässt sich der Stundensatz nicht einfach mit dem Arbeitnehmer-Stundenlohn gleichsetzen. Eine allgemeingültige Höhe gibt es nicht; sie hängt von der individuellen Kostenstruktur und dem Geschäftsmodell ab.</p>
+
+    <h2 style="margin-top:40px;">Was gilt für TVöD und Mindestlohn 2026 und 2027?</h2>
+    <p><strong>TVöD:</strong> Nach § 24 Abs. 3 TVöD werden in Monatsbeträgen festgelegte Entgeltbestandteile durch das 4,348-Fache der regelmäßigen wöchentlichen Arbeitszeit geteilt. Bei 39 Wochenstunden: 39 × 4,348 = 169,57 Stunden.</p>
+    <p>Beispiel (Entgeltgruppe E 2, Stufe 1, TVöD VKA, Tabellenentgelt 2.767,54 €; TVöD VKA, Anlage A, gültig ab 1. Mai 2026): 2.767,54 € ÷ 169,57 = 16,32 €. Bei 30 Wochenstunden beträgt das anteilige Monatsentgelt 2.128,88 €. Der Stundenwert bleibt 16,32 €, weil Entgelt und Arbeitszeit im gleichen Verhältnis sinken.</p>
+    <p><strong>Mindestlohn:</strong> Nach § 1 MiLoG i. V. m. der Mindestlohnanpassungsverordnung beträgt der gesetzliche Mindestlohn 2026 13,90 € brutto je Zeitstunde und ab 1. Januar 2027 14,60 €. Bei einer 40-Stunden-Woche ergibt sich mit 13 ÷ 3 ein Monatsbrutto von 2.409,33 € (2026) beziehungsweise 2.530,67 € (2027).</p>
+    <p><strong>Minijob:</strong> Die Geringfügigkeitsgrenze beträgt 2026 603 € und 2027 633 €. Sie berechnet sich nach § 8 Abs. 1a SGB IV (Mindestlohn × 130 ÷ 3, aufgerundet auf volle Euro). Maximale Monatsstunden bei Mindestlohn: 2026 603 ÷ 13,90 = 43,38; 2027 633 ÷ 14,60 = 43,36.</p>
+
+    <h2 style="margin-top:40px;">Weitere Rechner und wichtige Hinweise</h2>
+    <p>Nach § 3 ArbZG darf die werktägliche Arbeitszeit 8 Stunden nicht überschreiten. Eine Verlängerung auf bis zu 10 Stunden ist zulässig, wenn innerhalb von 6 Kalendermonaten oder 24 Wochen im Durchschnitt 8 Stunden werktäglich nicht überschritten werden. Nach § 4 ArbZG stehen bei mehr als 6 bis zu 9 Stunden Arbeitszeit mindestens 30 Minuten Pause zu, bei mehr als 9 Stunden mindestens 45 Minuten. Zwischen zwei Arbeitstagen müssen mindestens 11 Stunden Ruhezeit liegen (§ 5 Abs. 1 ArbZG). Ruhepausen sind keine Arbeitszeit und nur dann bezahlt, wenn das vereinbart ist.</p>
+    <p>Nutzen Sie den <a href="https://arbeitszeitrechner365.de/pausenrechner" style="color:var(--navy);font-weight:600;">Pausenrechner</a>, den <a href="https://arbeitszeitrechner365.de/ueberstunden-rechner" style="color:var(--navy);font-weight:600;">Überstunden-Rechner</a>, den <a href="https://arbeitszeitrechner365.de/arbeitszeitrechner-monat" style="color:var(--navy);font-weight:600;">Monatsstunden-Rechner</a> (20 bis 40 Wochenstunden) und den <a href="https://arbeitszeitrechner365.de/minijob-rechner" style="color:var(--navy);font-weight:600;">Minijob-Rechner</a> (Grenzen 603 € in 2026, 633 € in 2027).</p>
+    <p>Diese Inhalte dienen der allgemeinen Orientierung und sind keine Rechtsberatung. Im Einzelfall helfen Betriebsrat oder ein Fachanwalt für Arbeitsrecht.</p>
+    <p>Probieren Sie gerne den kostenlosen Stundenlohn-Rechner oben auf dieser Seite aus. Sie benötigen weder einen Login noch einen Download, um Ihren persönlichen Brutto-Stundenlohn zu berechnen.</p>
+  </div>
+</section>
+
+
 <!-- ════ FAQ SECTION ════ -->
 <section class="section section-alt">
   <div class="container">
@@ -639,25 +779,25 @@ details.faq[open] summary::after{content:'−';}
       <details class="faq" open>
         <summary>Wie berechnet man den Stundenlohn aus dem Monatsgehalt?</summary>
         <div class="faq-body">
-          Teilen Sie Ihr Bruttomonatsgehalt durch Ihre monatlichen Arbeitsstunden. Diese ergeben sich aus Ihren Wochenstunden multipliziert mit dem Faktor 4,35, also den durchschnittlichen Wochen pro Monat. Beispiel: 3.000 Euro geteilt durch 174 Stunden (40 Stunden mal 4,35) ergibt 17,24 Euro pro Stunde. Der Rechner oben führt diese Rechnung für Sie aus.
+          Berechnen Sie die Monatsstunden (Wochenstunden × 13 ÷ 3) und teilen Sie das Bruttomonatsgehalt durch dieses Ergebnis. Bei 3.500 € und 40 Wochenstunden sind es 20,19 €. Verwenden Sie die vertraglich vereinbarte Wochenarbeitszeit. Wer stattdessen mit dem Faktor 4,35 rechnet, kommt auf 17,24 €.
         </div>
       </details>
       <details class="faq">
         <summary>Wie berechnet man aus dem Stundenlohn das Monatsgehalt?</summary>
         <div class="faq-body">
-          Multiplizieren Sie Ihren Brutto-Stundenlohn mit Ihren Wochenstunden und dem Faktor 4,35. Beispiel: 20 Euro mal 40 Stunden mal 4,35 ergibt 3.480 Euro brutto im Monat. Das Jahresgehalt erhalten Sie, indem Sie das Monatsgehalt mit zwölf multiplizieren – hier also 41.760 Euro. Zuschläge, etwa für Nachtarbeit, kommen gegebenenfalls hinzu.
+          Multiplizieren Sie Ihren Brutto-Stundenlohn mit Ihren Wochenstunden und dem Faktor 13 ÷ 3. Beispiel: 20 Euro mal 40 Stunden mal 13 ÷ 3 ergibt 3.466,67 Euro brutto im Monat. Das Jahresgehalt erhalten Sie, indem Sie das Monatsgehalt mit zwölf multiplizieren – hier also 41.600 Euro. Zuschläge, etwa für Nachtarbeit, kommen gegebenenfalls hinzu.
         </div>
       </details>
       <details class="faq">
-        <summary>Warum rechnet man mit dem Faktor 4,35?</summary>
+        <summary>Ist der Faktor 4,35 oder 4,3333 richtig?</summary>
         <div class="faq-body">
-          Ein Jahr hat 52 Wochen, geteilt durch zwölf Monate ergibt das durchschnittlich 4,333 Wochen pro Monat. In der Lohnabrechnung hat sich der gerundete Faktor 4,35 durchgesetzt, weil er auch Feiertage und die ungleiche Monatslänge ausgleicht. Er ist in DATEV, SAP HCM und Lexware Standard. Mit 40 Wochenstunden ergeben sich so 174 Monatsstunden.
+          Einen gesetzlichen Faktor gibt es nicht. Üblich ist der rechnerische Durchschnitt 52 ÷ 12 = 4,3333. 4,35 ist ein gerundeter Kalenderwert, 4,348 der tarifliche Divisor im TVöD. Maßgeblich ist, was Arbeitsvertrag, Tarifvertrag oder Lohnabrechnung vorsehen.
         </div>
       </details>
       <details class="faq">
         <summary>Was ist der gesetzliche Mindestlohn 2026?</summary>
         <div class="faq-body">
-          Seit dem 1. Januar 2026 beträgt der gesetzliche Mindestlohn 13,90 Euro brutto pro Stunde (§ 1 MiLoG). Ihr Stundenlohn darf nicht darunter liegen, außer es greift eine gesetzliche Ausnahme, etwa für Auszubildende oder Langzeitarbeitslose in den ersten sechs Monaten. Der Rechner prüft Ihren Stundenlohn automatisch gegen diesen Satz und warnt bei Unterschreitung.
+          Seit dem 1. Januar 2026 beträgt der gesetzliche Mindestlohn 13,90 Euro brutto pro Stunde (§ 1 MiLoG). Ihr Stundenlohn darf nicht darunter liegen, außer es greift eine gesetzliche Ausnahme, etwa für Auszubildende oder Langzeitarbeitslose in den ersten sechs Monaten. Der Rechner prüft Ihren Stundenlohn automatisch gegen diesen Satz und warnt bei Unterschreitung. Ab 1. Januar 2027 beträgt er 14,60 € (Fünfte Mindestlohnanpassungsverordnung).
         </div>
       </details>
       <details class="faq">
@@ -669,19 +809,37 @@ details.faq[open] summary::after{content:'−';}
       <details class="faq">
         <summary>Wie viele Stunden darf ich bei einem Minijob höchstens arbeiten?</summary>
         <div class="faq-body">
-          Das hängt von Ihrem Stundenlohn ab: Die Minijob-Grenze beträgt seit 2026 603 Euro im Monat (zuvor 556 Euro). Bei einem Stundenlohn von 13,90 Euro entspricht das rund 43,4 Stunden im Monat, also etwa zehn Stunden pro Woche. Verdienen Sie mehr pro Stunde, sinkt die zulässige Stundenzahl. Der Minijob-Rechner zeigt Ihnen die genaue Grenze für Ihren Lohn.
+          Das hängt von Ihrem Stundenlohn ab: Die Minijob-Grenze beträgt seit 2026 603 Euro im Monat (zuvor 556 Euro). Bei einem Stundenlohn von 13,90 Euro entspricht das 43,38 Stunden im Monat, also etwa zehn Stunden pro Woche. Ab 2027 beträgt die Grenze 633 Euro; bei 14,60 Euro Mindestlohn sind das 43,36 Stunden im Monat. Verdienen Sie mehr pro Stunde, sinkt die zulässige Stundenzahl. Der Minijob-Rechner zeigt Ihnen die genaue Grenze für Ihren Lohn.
         </div>
       </details>
       <details class="faq">
         <summary>Was ist der Unterschied zwischen Brutto- und Netto-Stundenlohn?</summary>
         <div class="faq-body">
-          Der Brutto-Stundenlohn ist der Lohn vor Abzug von Lohnsteuer und Sozialversicherungsbeiträgen – er steht in Ihrem Arbeitsvertrag. Der Netto-Stundenlohn ist das, was nach allen Abzügen je Stunde übrig bleibt. Er hängt von Ihrer Steuerklasse, Ihrem Bundesland, der Krankenkasse und weiteren Faktoren ab. Dieser Rechner arbeitet bewusst mit Bruttowerten, wie die Lohnabrechnung.
+          Der Brutto-Stundenlohn ist der Lohn vor Abzug von Lohnsteuer und Sozialversicherungsbeiträgen – er steht in Ihrem Arbeitsvertrag. Er ist für die Prüfung des Mindestlohns nach § 1 MiLoG maßgeblich. Der Netto-Stundenlohn ist das, was nach allen Abzügen je Stunde übrig bleibt. Er hängt von Ihrer Steuerklasse, Ihrem Bundesland, der Krankenkasse und weiteren Faktoren ab. Dieser Rechner arbeitet bewusst mit Bruttowerten, wie die Lohnabrechnung. Eine genaue Berechnung ermöglicht der BMF-Lohnsteuerrechner.
         </div>
       </details>
       <details class="faq">
         <summary>Muss mein Arbeitgeber meine Arbeitszeit erfassen?</summary>
         <div class="faq-body">
-          Ja: Seit dem BAG-Beschluss von September 2022, aufbauend auf dem EuGH-Urteil von 2019, muss der Arbeitgeber Beginn, Ende und Dauer Ihrer täglichen Arbeitszeit systematisch erfassen. Das gilt auch für Teilzeit und Minijobs. Führen Sie Ihre Stunden zusätzlich selbst mit – etwa im Zeitkonto – damit Ihr Stundenlohn und Ihr Monatsgehalt jederzeit nachprüfbar bleiben.
+          Ja: Das Bundesarbeitsgericht hat mit Beschluss vom 13.09.2022 (1 ABR 22/21) entschieden, dass Arbeitgeber nach § 3 Abs. 2 Nr. 1 ArbSchG verpflichtet sind, ein System zur Erfassung der Arbeitszeit einzuführen. Das gilt auch für Teilzeit und Minijobs. Führen Sie Ihre Stunden zusätzlich selbst mit – etwa im Zeitkonto – damit Ihr Stundenlohn und Ihr Monatsgehalt jederzeit nachprüfbar bleiben.
+        </div>
+      </details>
+      <details class="faq">
+        <summary>Wie viel Brutto bei 18 € Stundenlohn?</summary>
+        <div class="faq-body">
+          Bei 40 Wochenstunden 3.120,00 € monatlich und 37.440 € jährlich. Bei 37,5 Stunden sind es 2.925,00 €, bei 30 Stunden 2.340,00 € monatlich.
+        </div>
+      </details>
+      <details class="faq">
+        <summary>Wie viel ist 3.000 € brutto in Stundenlohn?</summary>
+        <div class="faq-body">
+          Bei 40 Wochenstunden 17,31 €, bei 39 Stunden 17,75 €, bei 37,5 Stunden 18,46 € und bei 30 Stunden 23,08 €.
+        </div>
+      </details>
+      <details class="faq">
+        <summary>Was ist der effektive Stundenlohn?</summary>
+        <div class="faq-body">
+          Jahresgehalt geteilt durch die tatsächlich geleisteten Stunden. Bei 36.000 € und 1.760 Stunden sind es 20,45 €. Er ist weder der vertragliche Stundenlohn noch ein Nettolohn.
         </div>
       </details>
     </div>
@@ -691,7 +849,7 @@ details.faq[open] summary::after{content:'−';}
       <div class="author-avatar">W</div>
       <div>
         <div class="author-name">Tobias Weber – Fachredakteur für Arbeitsrecht &amp; HR</div>
-        <div class="author-creds">Fachlich geprüft · Zuletzt aktualisiert: Oktober 2026</div>
+        <div class="author-creds">Fachlich geprüft · Zuletzt aktualisiert: Dezember 2026</div>
         <div class="author-desc">
           Alle Berechnungen und rechtlichen Erläuterungen basieren auf dem deutschen <a href="https://www.gesetze-im-internet.de/milog/__1.html" target="_blank" rel="noopener" style="color:var(--navy);font-weight:600;">§ 1 MiLoG (Mindestlohn)</a>,
           <a href="https://www.gesetze-im-internet.de/arbzg/__3.html" target="_blank" rel="noopener" style="color:var(--navy);font-weight:600;">§ 3 ArbZG (Arbeitszeit)</a>,
@@ -708,7 +866,7 @@ details.faq[open] summary::after{content:'−';}
     <!-- SUMMARY NOTE -->
     <div class="box box-tip" style="margin-top:24px;">
       <strong>Zusammenfassung: Stundenlohn auf einen Blick</strong>
-      Stundenlohn = Bruttomonatsgehalt ÷ (Wochenstunden × 4,35). Beispiel: 3.000 € ÷ 174 Stunden (40 Stunden × 4,35) = 17,24 € pro Stunde. Umgekehrt: Stundenlohn × Wochenstunden × 4,35 = Monatsgehalt; × 12 = Jahresgehalt. Gesetzlicher Mindestlohn seit 1. Januar 2026: 13,90 € brutto pro Stunde (§ 1 MiLoG). Minijob-Grenze 2026: 603 € im Monat.
+      Stundenlohn = Bruttomonatsgehalt ÷ (Wochenstunden × 13 ÷ 3). Beispiel: 3.000 € ÷ 173,33 Stunden (40 Stunden × 13 ÷ 3) = 17,31 € pro Stunde. Umgekehrt: Stundenlohn × Wochenstunden × 13 ÷ 3 = Monatsgehalt; × 12 = Jahresgehalt. Gesetzlicher Mindestlohn seit 1. Januar 2026: 13,90 € brutto pro Stunde (§ 1 MiLoG), ab 1. Januar 2027: 14,60 €. Minijob-Grenze 2026: 603 €, 2027: 633 € im Monat.
       <a href="#rechner" style="color:#1d4ed8;font-weight:700;">Jetzt Ihren Stundenlohn berechnen →</a>
     </div>
 
@@ -717,7 +875,7 @@ details.faq[open] summary::after{content:'−';}
     <div class="rel-grid">
       <a href="https://arbeitszeitrechner365.de/minijob-rechner" class="rel-card">
         <div class="rel-tag">Minijob</div>
-        <div class="rel-title">Minijob-Rechner – 603-€-Grenze prüfen</div>
+        <div class="rel-title">Minijob-Rechner – 603-€-Grenze prüfen (2027: 633 €)</div>
       </a>
       <a href="https://arbeitszeitrechner365.de/ueberstunden-rechner" class="rel-card">
         <div class="rel-tag">Überstunden</div>
@@ -848,8 +1006,9 @@ function calcStundenlohn(){
     return;
   }
   if(isNaN(mindest) || mindest <= 0) mindest = 13.9;
+  var minijobGrenze = (mindest >= 14.60) ? 633 : 603; var minijobJahr = (mindest >= 14.60) ? '2027' : '2026';
 
-  var monatsStd = wochen * 4.35;
+  var monatsStd = wochen * 13 / 3;
   var stundenlohn, monat;
   if(mode === 'gehalt'){
     monat = num('s-gehalt');
@@ -888,12 +1047,12 @@ function calcStundenlohn(){
   } else {
     html += '<div class="status-banner status-ok">✅ <span><strong>Mindestlohn-Check bestanden (§ 1 MiLoG):</strong> Ihr Stundenlohn von ' + fmtEUR(stundenlohn) + ' liegt ' + fmtEUR(abstand) + ' pro Stunde über dem gesetzlichen Mindestlohn von ' + fmtEUR(mindest) + '.</span></div>';
   }
-  if(monat <= 603){
-    html += '<div class="status-banner status-ok">🧹 <span><strong>Minijob-Hinweis:</strong> Ihr Monatsgehalt von ' + fmtEUR(monat) + ' liegt innerhalb der Minijob-Grenze von 603 € (2026). Prüfen Sie Details mit dem <a href="https://arbeitszeitrechner365.de/minijob-rechner" style="color:#86efac;font-weight:700;">Minijob-Rechner</a>.</span></div>';
+  if(monat <= minijobGrenze){
+    html += '<div class="status-banner status-ok">🧹 <span><strong>Minijob-Hinweis:</strong> Ihr Monatsgehalt von ' + fmtEUR(monat) + ' liegt innerhalb der Minijob-Grenze von ' + minijobGrenze + ' € (' + minijobJahr + '). Prüfen Sie Details mit dem <a href="https://arbeitszeitrechner365.de/minijob-rechner" style="color:#86efac;font-weight:700;">Minijob-Rechner</a>.</span></div>';
   } else if(monat <= 2000){
-    html += '<div class="status-banner status-warn">ℹ️ <span><strong>Midijob-Bereich:</strong> Ihr Monatsgehalt von ' + fmtEUR(monat) + ' liegt über der Minijob-Grenze (603 €, 2026), aber im Übergangsbereich bis 2.000 € – hier gelten reduzierte Sozialversicherungsbeiträge.</span></div>';
+    html += '<div class="status-banner status-warn">ℹ️ <span><strong>Midijob-Bereich:</strong> Ihr Monatsgehalt von ' + fmtEUR(monat) + ' liegt über der Minijob-Grenze (' + minijobGrenze + ' €, ' + minijobJahr + '), aber im Übergangsbereich bis 2.000 € – hier gelten reduzierte Sozialversicherungsbeiträge.</span></div>';
   }
-  html += '<div class="status-banner status-ok">📋 <span><strong>Formel:</strong> ' + fmtDE(wochen) + ' Wochenstunden × 4,35 = ' + fmtDE(monatsStd) + ' Monatsstunden. ' + (mode === 'gehalt' ? fmtEUR(monat) + ' ÷ ' + fmtDE(monatsStd) + ' = ' + fmtEUR(stundenlohn) + ' pro Stunde.' : fmtEUR(stundenlohn) + ' × ' + fmtDE(monatsStd) + ' = ' + fmtEUR(monat) + ' im Monat.') + ' Jahresgehalt: ' + fmtEUR(jahr) + '.</span></div>';
+  html += '<div class="status-banner status-ok">📋 <span><strong>Formel:</strong> ' + fmtDE(wochen) + ' Wochenstunden × 13 ÷ 3 = ' + fmtDE(monatsStd) + ' Monatsstunden. ' + (mode === 'gehalt' ? fmtEUR(monat) + ' ÷ ' + fmtDE(monatsStd) + ' = ' + fmtEUR(stundenlohn) + ' pro Stunde.' : fmtEUR(stundenlohn) + ' × ' + fmtDE(monatsStd) + ' = ' + fmtEUR(monat) + ' im Monat.') + ' Jahresgehalt: ' + fmtEUR(jahr) + '.</span></div>';
   box.innerHTML = html;
 }
 ['s-mode','s-wochen','s-gehalt','s-lohn','s-mindest'].forEach(function(id){
