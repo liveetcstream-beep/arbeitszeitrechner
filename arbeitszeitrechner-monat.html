@@ -36,7 +36,7 @@
   "softwareVersion": "2026.2",
   "isAccessibleForFree": true,
   "featureList": [
-    "Minutengenaue Umrechnung von Wochenstunden in Monatsstunden (Faktor 4,35)",
+    "Minutengenaue Umrechnung von Wochenstunden in Monatsstunden (Faktor 52 ÷ 12 = 4,3333)",
     "Berechnung von Brutto- und Netto-Jahresarbeitsstunden",
     "Tarifreferenztabelle für 18h, 20h, 25h, 30h, 35h, 37,5h, 38,5h (TV-L), 39h (TVöD) und 40h Vollzeit",
     "Abzug von bundesweiten Feiertagen für alle 16 Bundesländer",
@@ -90,14 +90,14 @@
     {
       "@type": "HowToStep",
       "position": 2,
-      "name": "Monatsfaktor 4,35 anwenden",
-      "text": "Multiplizieren Sie die Wochenarbeitszeit mit dem bundesweit anerkannten statistischen Faktor 4,35 (52 Wochen ÷ 12 Monate = 4,333... gerundet auf 4,35)."
+      "name": "Monatsfaktor 4,3333 (52 ÷ 12) anwenden",
+      "text": "Multiplizieren Sie die Wochenarbeitszeit mit dem Faktor 52 ÷ 12 = 4,3333 (kaufmännischer Monatsfaktor)."
     },
     {
       "@type": "HowToStep",
       "position": 3,
       "name": "Monatliche Soll-Arbeitszeit ablesen",
-      "text": "Das Ergebnis liefert die durchschnittliche Monatsstundenzahl (z.B. 37,5 × 4,35 = 163,125 Stunden/Monat)."
+      "text": "Das Ergebnis liefert die durchschnittliche Monatsstundenzahl (z.B. 37,5 × 52 ÷ 12 = 162,5 Stunden/Monat)."
     }
   ]
 }
@@ -114,7 +114,7 @@
       "name": "Wie viele Arbeitsstunden hat ein Monat bei 40 Stunden Woche?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Bei einer 40-Stunden-Woche ergeben sich durchschnittlich 173,3 Arbeitsstunden pro Monat (Formel: 40 × 4,35). Das entspricht ca. 2.080 Jahresstunden brutto, ohne Feiertage und Urlaub."
+        "text": "Bei einer 40-Stunden-Woche ergeben sich durchschnittlich 173,3 Arbeitsstunden pro Monat (Formel: 40 × 52 ÷ 12 = 4,3333). Das entspricht ca. 2.080 Jahresstunden (brutto, ohne Feiertage und Urlaub)."
       }
     },
     {
@@ -122,15 +122,15 @@
       "name": "Wie viele Stunden pro Monat bei 37,5 Stunden Woche?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "37,5 × 4,35 = 163,1 Stunden/Monat. Mit dem genauen Faktor 4,33 (52 Wochen ÷ 12 Monate) sind es 162,5 Stunden/Monat. Dieser Wert ist typisch für Verträge im Einzelhandel (ver.di-Tarifvertrag) oder ältere Vollzeit-Verträge. Pro Jahr: ca. 1.950 Jahresstunden."
+        "text": "Durchschnittlich 162,5 Stunden (37,5 × 52 ÷ 12), bei fünf Tagen 7,5 Stunden täglich. Mit dem gerundeten Faktor 4,35 erhalten Sie 163,1 Monatsstunden. Achten Sie auf die vertraglich vereinbarte Methode."
       }
     },
     {
       "@type": "Question",
-      "name": "Woher kommt der Faktor 4,35 bei der Monatsstunden-Berechnung?",
+      "name": "Ist der Monatsfaktor 4,33 oder 4,35 richtig?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Der Faktor 4,35 ergibt sich aus 52 Wochen im Jahr geteilt durch 12 Monate = 4,333, aufgerundet auf 4,35. Er ist der statistische Durchschnittswert für die Anzahl der Wochen pro Monat über ein gesamtes Jahr."
+        "text": "Beide kommen in der Praxis vor, beruhen aber auf unterschiedlichen Herleitungen. 4,3333 (= 52 ÷ 12) ist der kaufmännische Durchschnitt, 4,33 ist dessen gerundete Form. 4,35 ist ein gerundeter Kalenderwert. Bei 40 Stunden ergeben sich 173,33 bzw. 174,0 Monatsstunden. Maßgeblich ist die Methode im Arbeits- oder Tarifvertrag."
       }
     },
     {
@@ -138,7 +138,23 @@
       "name": "Wie viele Stunden im Monat bei TVöD (39h Woche)?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "TVöD Bund/Kommunen: 39 × 4,35 = 169,7 Stunden/Monat. TVöD Länder (TV-L): 38,5 × 4,35 = 167,5 Stunden/Monat."
+        "text": "Mit 52 ÷ 12 sind es 169,0 Stunden. Für das Stundenentgelt verwendet der TVöD nach § 24 Abs. 3 den Divisor 4,348, das ergibt 39 × 4,348 = 169,6 Stunden. Beim TV-L (38,5 h) sind es 38,5 × 4,348 = 167,4 Stunden."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sind 160 Stunden im Monat Vollzeit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Das hängt davon ab. Als Durchschnitt entsprechen 160 Stunden ÷ 4,3333 rund 36,9 Wochenstunden, also etwa einer 37-Stunden-Woche. Eine gesetzliche Vollzeit-Grenze gibt es nicht; nach § 2 Abs. 1 TzBfG ist maßgeblich die Arbeitszeit vergleichbarer Vollzeitbeschäftigter. Als konkreter Monat können 160 Stunden 20 Arbeitstagen à 8 Stunden entsprechen, im Jahr 2026 etwa dem Februar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was ist die normale Arbeitszeit im Monat?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Das ArbZG schreibt keine monatliche Arbeitszeit vor. § 3 ArbZG begrenzt die werktägliche Arbeitszeit auf 8 Stunden und erlaubt eine Verlängerung auf bis zu 10 Stunden, wenn innerhalb von 6 Kalendermonaten oder 24 Wochen im Durchschnitt 8 Stunden werktäglich nicht überschritten werden. Die regelmäßige Arbeitszeit ergibt sich aus Arbeits- oder Tarifvertrag. Bei 40 Wochenstunden sind es durchschnittlich 173,3 Monatsstunden. Viele Tarifmodelle liegen zwischen 35 und 40 Wochenstunden."
       }
     },
     {
@@ -146,7 +162,31 @@
       "name": "Wie viele Arbeitstage hat ein Monat 2026?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Je nach Monat zwischen 20 und 23 Arbeitstage (Montag–Freitag). Der Jahresdurchschnitt 2026 liegt bei 261 Werktagen vor Feiertagsabzug. Juli und Dezember 2026 haben je 23 Arbeitstage – den Höchstwert."
+        "text": "Bei einer Fünf-Tage-Woche liegen die Monate vor Abzug der Feiertage zwischen 20 und 23 Wochentagen. Februar hat 20, Mai 21, Juli und Dezember je 23. Nach Abzug der bundesweiten Feiertage hat der Mai nur 18 Arbeitstage. Regionale Feiertage kommen je nach Bundesland hinzu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie berechne ich meine Monatsstunden selbst?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Multiplizieren Sie die vereinbarten Wochenstunden mit 52 und teilen Sie durch 12. Bei 39 Stunden ergibt sich 39 × 52 ÷ 12 = 169,0 Stunden. Das Ergebnis ist ein Durchschnittswert und nicht automatisch die Sollarbeitszeit jedes einzelnen Monats."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Warum stimmt meine Abrechnung nicht mit dem Monatsdurchschnitt überein?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die tatsächlichen Sollstunden hängen von der konkreten Verteilung der Arbeitstage, den Feiertagen und den vertraglichen Regelungen ab. Deshalb können Monatsabrechnungen von 173,3 Stunden abweichen. Prüfen Sie, ob Ihr Arbeitgeber mit einem Arbeitszeitkonto oder einer tariflichen Durchschnittsberechnung arbeitet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Zählen Feiertage zu den Monatsstunden?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gesetzliche Feiertage auf einem regulären Arbeitstag mindern die zu leistenden Sollstunden. Das Entgelt dafür wird nach § 2 Abs. 1 EFZG fortgezahlt, es gibt keine Kürzung des Monatsgehalts. Ein Beispiel ist der Mai 2026 mit 144 Sollstunden bei 40 Wochenstunden."
       }
     },
     {
@@ -154,7 +194,7 @@
       "name": "Wie berechnet man die Jahresarbeitszeit korrekt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Formel: Wochenstunden × 52 = Jahresstunden brutto. Dann Feiertage × Stunden pro Tag und Urlaubstage × Stunden pro Tag abziehen, um die effektive Nettojahresstunden zu erhalten. Beispiel: 40h × 52 = 2.080h − (10 × 8h) − (30 × 8h) = 1.760 Nettostunden."
+        "text": "Formel: Wochenstunden × 52 = Jahresstunden (brutto). Dann: – Feiertage × Stunden/Tag – Urlaubstage × Stunden/Tag = effektive Nettojahresstunden. Beispiel: 40h × 52 = 2.080h – (10 × 8h) – (30 × 8h) = 1.760 Nettostunden."
       }
     },
     {
@@ -162,7 +202,7 @@
       "name": "Wie viele Stunden hat ein Monat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ein Monat hat bei einer 40-Stunden-Woche durchschnittlich 173,3 Arbeitsstunden. Bei 37,5 Stunden sind es 163,1 Stunden, bei 39 Stunden 169,7 Stunden und bei 32 Stunden 139,2 Stunden. Alle Werte finden Sie in der Tabelle oben – geben Sie Ihre Wochenstunden in den Rechner ein, um Ihre persönlichen Monatsstunden zu berechnen."
+        "text": "Ein Monat hat bei einer 40-Stunden-Woche durchschnittlich 173,3 Arbeitsstunden. Bei 37,5 Stunden sind es 162,5 Stunden, bei 39 Stunden 169,0 Stunden und bei 32 Stunden 138,7 Stunden. Alle Werte finden Sie in der Tabelle oben – geben Sie Ihre Wochenstunden in den Rechner ein, um Ihre persönlichen Monatsstunden zu berechnen."
       }
     }
   ]
@@ -449,7 +489,7 @@ details.faq[open] summary::after{content:'−';}
     </h1>
     <p class="hero-sub">
       <strong>Monatsstunden berechnen</strong> ist einfach: Bei einer 40-Stunden-Woche sind es
-      173,3 Monatsstunden, bei 37,5 Stunden 163,1 Stunden und bei 39 Stunden 169,7 Stunden.
+      173,3 Monatsstunden, bei 37,5 Stunden 162,5 Stunden und bei 39 Stunden 169,0 Stunden.
       Wochenstunden eingeben – sofort Monatsstunden, Jahresstunden und Feiertagskorrektur
       nach Bundesland. Für alle Vertragsmodelle, TVöD und Teilzeit.
     </p>
@@ -488,12 +528,12 @@ details.faq[open] summary::after{content:'−';}
         <div class="field-group">
           <label for="bundesland">Bundesland (für Feiertagskorrektur)</label>
           <select id="bundesland">
-            <option value="10">Bundesweit (10 Feiertage)</option>
+            <option value="9">Bundesweit (9 Feiertage)</option>
             <option value="13">Bayern (BY) – 13 Feiertage</option>
             <option value="12">Baden-Württemberg (BW) – 12 Feiertage</option>
             <option value="11">Nordrhein-Westfalen (NW) – 11 Feiertage</option>
-            <option value="12">Hessen (HE) – 12 Feiertage</option>
-            <option value="12">Rheinland-Pfalz (RP) – 12 Feiertage</option>
+            <option value="10">Hessen (HE) – 10 Feiertage</option>
+            <option value="11">Rheinland-Pfalz (RP) – 11 Feiertage</option>
             <option value="11">Sachsen (SN) – 11 Feiertage</option>
             <option value="11">Thüringen (TH) – 11 Feiertage</option>
             <option value="10">Berlin (BE) – 10 Feiertage</option>
@@ -548,7 +588,7 @@ function berechne(){
   const feiertage = parseInt(document.getElementById('bundesland').value)||10;
   const urlaub = parseInt(document.getElementById('urlaubstage').value)||30;
   const stundeProTag = ws / tage;
-  const monat = (ws * 4.35).toFixed(1);
+  const monat = (ws * 52 / 12).toFixed(1).replace('.', ',');
   const jahr = (ws * 52).toFixed(0);
   const jahrNachFeiertag = (ws * 52 - feiertage * stundeProTag).toFixed(0);
   const jahrNachUrlaub = (ws * 52 - feiertage * stundeProTag - urlaub * stundeProTag).toFixed(0);
@@ -557,7 +597,7 @@ function berechne(){
   document.getElementById('r-feier').textContent = jahrNachFeiertag + ' h';
   document.getElementById('r-urlaub').textContent = jahrNachUrlaub + ' h';
   document.getElementById('r-formel').textContent =
-    `Formel: ${ws}h × 4,35 = ${monat} Monatsstunden | ${ws}h × 52 = ${jahr} Jahresstunden (brutto)`;
+    `Formel: ${String(ws).replace('.', ',')}h × 52 ÷ 12 = ${monat} Monatsstunden | ${String(ws).replace('.', ',')}h × 52 = ${jahr} Jahresstunden (brutto)`;
   document.getElementById('results').classList.add('show');
 }
 </script>
@@ -574,18 +614,18 @@ function berechne(){
     <div class="qa-box">
       <div class="qa-label">⚡ Schnellantwort</div>
       <p>
-        <strong>Monatliche Arbeitszeit berechnen:</strong> Wochenstunden × 4,35 = Monatsstunden.
+        <strong>Monatliche Arbeitszeit berechnen:</strong> Wochenstunden × 52 ÷ 12 = Monatsstunden.
         Bei 40 Stunden/Woche = <strong>173,3 Stunden/Monat</strong>.
-        Bei 37,5 Stunden/Woche = <strong>163,1 Stunden/Monat</strong>.
-        Faktor 4,35 = Durchschnitt aus 52 Wochen ÷ 12 Monate.
+        Bei 37,5 Stunden/Woche = <strong>162,5 Stunden/Monat</strong>.
+        Faktor 52 ÷ 12 = 4,3333 ist der kaufmännische Durchschnitt.
       </p>
     </div>
 
     <div class="formula">
       <div class="f-label">📐 Formel – Monatliche Arbeitszeit</div>
-      <div class="f-main">Wochenstunden × 4,35 = Monatsstunden</div>
+      <div class="f-main">Wochenstunden × 52 ÷ 12 = Monatsstunden</div>
       <div class="f-note">
-        Beispiel: 40 h/Woche × 4,35 = 173,3 h/Monat | 39 h × 4,35 = 169,7 h/Monat (TVöD Bund)
+        Beispiel: 40 h/Woche × 52 ÷ 12 = 173,3 h/Monat | 39 h × 52 ÷ 12 = 169,0 h/Monat (TVöD Bund)
       </div>
     </div>
 
@@ -615,7 +655,7 @@ function berechne(){
       <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:22px;">
         <h3 style="font-size:15.5px;margin-bottom:8px;">Wie viele Stunden bei 37,5h Woche im Monat?</h3>
         <p style="font-size:14px;color:var(--muted);margin:0;line-height:1.65;">
-          37,5 × 4,35 = <strong>163,1 Stunden/Monat</strong>.
+          37,5 × 52 ÷ 12 = <strong>162,5 Stunden/Monat</strong>.
           Das ist häufig in Tarifverträgen des Einzelhandels oder bei älteren Vollzeit-Verträgen
           zu finden. Im Jahr entspricht das 1.950 Jahresstunden (brutto, ohne Feiertage).
         </p>
@@ -633,15 +673,15 @@ function berechne(){
         <h3 style="font-size:15.5px;margin-bottom:8px;">Wie berechne ich effektive Jahresstunden mit Feiertagen?</h3>
         <p style="font-size:14px;color:var(--muted);margin:0;line-height:1.65;">
           Jahresstunden (brutto) – (Feiertage × Stunden/Tag) = effektive Jahresstunden.
-          Beispiel Bayern (13 Feiertage, 8h/Tag): 2.080 – 104 = <strong>1.976 h</strong>.
+          Beispiel Bayern 2026 (9 Feiertage auf Wochentagen, 8h/Tag): 261 Wochentage − 9 Feiertage = 252 Arbeitstage × 8 h = <strong>2.016 h</strong>.
         </p>
       </div>
 
       <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:22px;">
         <h3 style="font-size:15.5px;margin-bottom:8px;">Wie viele Arbeitstage hat 2026?</h3>
         <p style="font-size:14px;color:var(--muted);margin:0;line-height:1.65;">
-          2026 hat <strong>261 Werktage</strong> (Montag–Freitag) vor Abzug der Feiertage.
-          Nach bundesweiten Feiertagen verbleiben 251 effektive Arbeitstage.
+          2026 hat <strong>261 Wochentage</strong> (Montag–Freitag) vor Abzug der Feiertage.
+          Nach bundesweiten Feiertagen verbleiben 254 effektive Arbeitstage.
         </p>
       </div>
 
@@ -657,7 +697,7 @@ function berechne(){
     <h2>Arbeitsstunden pro Monat – vollständige Tabelle 2026</h2>
     <p class="lead">
       Alle gängigen Wochenstunden-Modelle – von Minijob bis TVöD – auf einen Blick.
-      Formel: <strong>Wochenstunden × 4,35 = Monatsstunden</strong>.
+      Formel: <strong>Wochenstunden × 52 ÷ 12 = Monatsstunden</strong>.
     </p>
 
     <div class="tbl-wrap">
@@ -672,28 +712,28 @@ function berechne(){
           </tr>
         </thead>
         <tbody>
-          <tr><td>10 Std.</td><td>43,5 h</td><td>520 h</td><td>2,0 h</td><td>Minijob (klein)</td></tr>
-          <tr><td>15 Std.</td><td>65,3 h</td><td>780 h</td><td>3,0 h</td><td>Minijob / Teilzeit</td></tr>
-          <tr><td>20 Std.</td><td>87,0 h</td><td>1.040 h</td><td>4,0 h</td><td>Teilzeit 50 %</td></tr>
-          <tr><td>25 Std.</td><td>108,8 h</td><td>1.300 h</td><td>5,0 h</td><td>Teilzeit 62,5 %</td></tr>
-          <tr><td>30 Std.</td><td>130,5 h</td><td>1.560 h</td><td>6,0 h</td><td>Teilzeit 75 %</td></tr>
-          <tr><td>32 Std.</td><td>139,2 h</td><td>1.664 h</td><td>8,0 h</td><td>4-Tage-Woche</td></tr>
-          <tr><td>35 Std.</td><td>152,3 h</td><td>1.820 h</td><td>7,0 h</td><td>Teilzeit / Vollzeit</td></tr>
-          <tr><td>37 Std.</td><td>161,0 h</td><td>1.924 h</td><td>7,4 h</td><td>Teilzeit / Vollzeit</td></tr>
-          <tr class="highlight"><td><strong>37,5 Std.</strong></td><td><strong>163,1 h</strong></td><td><strong>1.950 h</strong></td><td><strong>7,5 h</strong></td><td><strong>Vollzeit (viele Tarifv.)</strong></td></tr>
-          <tr><td>38,5 Std.</td><td>167,5 h</td><td>2.002 h</td><td>7,7 h</td><td>TVöD Länder / TV-L</td></tr>
-          <tr><td>39 Std.</td><td>169,7 h</td><td>2.028 h</td><td>7,8 h</td><td>TVöD Bund/Kommunen</td></tr>
+          <tr><td>10 Std.</td><td>43,3 h</td><td>520 h</td><td>2,0 h</td><td>Minijob (klein)</td></tr>
+          <tr><td>15 Std.</td><td>65,0 h</td><td>780 h</td><td>3,0 h</td><td>Minijob / Teilzeit</td></tr>
+          <tr><td>20 Std.</td><td>86,7 h</td><td>1.040 h</td><td>4,0 h</td><td>Teilzeit 50 %</td></tr>
+          <tr><td>25 Std.</td><td>108,3 h</td><td>1.300 h</td><td>5,0 h</td><td>Teilzeit 62,5 %</td></tr>
+          <tr><td>30 Std.</td><td>130,0 h</td><td>1.560 h</td><td>6,0 h</td><td>Teilzeit 75 %</td></tr>
+          <tr><td>32 Std.</td><td>138,7 h</td><td>1.664 h</td><td>6,4 h (bei 4 Tagen: 8,0 h)</td><td>4-Tage-Woche</td></tr>
+          <tr><td>35 Std.</td><td>151,7 h</td><td>1.820 h</td><td>7,0 h</td><td>Teilzeit / Vollzeit</td></tr>
+          <tr><td>37 Std.</td><td>160,3 h</td><td>1.924 h</td><td>7,4 h</td><td>Teilzeit / Vollzeit</td></tr>
+          <tr class="highlight"><td><strong>37,5 Std.</strong></td><td><strong>162,5 h</strong></td><td><strong>1.950 h</strong></td><td><strong>7,5 h</strong></td><td><strong>Vollzeit (viele Tarifv.)</strong></td></tr>
+          <tr><td>38,5 Std.</td><td>166,8 h</td><td>2.002 h</td><td>7,7 h</td><td>TVöD Länder / TV-L</td></tr>
+          <tr><td>39 Std.</td><td>169,0 h</td><td>2.028 h</td><td>7,8 h</td><td>TVöD Bund/Kommunen</td></tr>
           <tr class="highlight"><td><strong>40 Std.</strong></td><td><strong>173,3 h</strong></td><td><strong>2.080 h</strong></td><td><strong>8,0 h</strong></td><td><strong>Vollzeit Standard</strong></td></tr>
-          <tr><td>42 Std.</td><td>182,7 h</td><td>2.184 h</td><td>8,4 h</td><td>Vollzeit (Branchen-TV)</td></tr>
-          <tr><td>42,5 Std.</td><td>184,9 h</td><td>2.210 h</td><td>8,5 h</td><td>Vollzeit (Branchen-TV)</td></tr>
-          <tr><td>45 Std.</td><td>195,8 h</td><td>2.340 h</td><td>9,0 h</td><td>Obere Grenze (ArbZG)</td></tr>
+          <tr><td>42 Std.</td><td>182,0 h</td><td>2.184 h</td><td>8,4 h</td><td>Vollzeit (Branchen-TV)</td></tr>
+          <tr><td>42,5 Std.</td><td>184,2 h</td><td>2.210 h</td><td>8,5 h</td><td>Vollzeit (Branchen-TV)</td></tr>
+          <tr><td>45 Std.</td><td>195,0 h</td><td>2.340 h</td><td>9,0 h</td><td>Obere Grenze (ArbZG)</td></tr>
         </tbody>
       </table>
     </div>
 
     <div class="box box-warn">
       <strong>⚠️ Durchschnitt vs. konkreter Monat</strong>
-      Der Faktor 4,35 ist ein Jahresdurchschnitt (52 Wochen ÷ 12 Monate).
+      Der Faktor 4,3333 (= 52 ÷ 12) ist der kaufmännische Jahresdurchschnitt.
       Manche Monate haben 20, andere 23 Arbeitstage. Für exakte Monatswerte
       nutzen Sie unseren <a href="#rechner" style="color:#92400e;font-weight:600;">interaktiven Monatsstunden-Rechner oben</a>.
     </div>
@@ -701,7 +741,7 @@ function berechne(){
     <!-- H3: Arbeitstage 2026 nach Monat -->
     <h3 style="margin-top:40px;margin-bottom:14px;">Arbeitstage 2026 nach Monat – Alle 12 Monate</h3>
     <p style="font-size:14.5px;color:var(--muted);margin-bottom:16px;">
-      Basis: Montag–Freitag, ohne Feiertage (bundesweit). Feiertage je nach Bundesland abziehen.
+      Basis: Montag–Freitag, ohne Feiertage (bundesweit). Feiertage je nach Bundesland abziehen. Bundesweit fallen 2026 sieben Feiertage auf einen Wochentag – im Mai bleiben dadurch nur 18 Arbeitstage (144 h bei 40 h/Woche).
     </p>
 
     <div class="tbl-wrap">
@@ -714,7 +754,7 @@ function berechne(){
           <tr><td>Februar 2026</td><td>20</td><td>160 h</td><td>150 h</td></tr>
           <tr><td>März 2026</td><td>22</td><td>176 h</td><td>165 h</td></tr>
           <tr><td>April 2026</td><td>22</td><td>176 h</td><td>165 h</td></tr>
-          <tr><td>Mai 2026</td><td>20</td><td>160 h</td><td>150 h</td></tr>
+          <tr><td>Mai 2026</td><td>21</td><td>168 h</td><td>157,5 h</td></tr>
           <tr><td>Juni 2026</td><td>22</td><td>176 h</td><td>165 h</td></tr>
           <tr><td>Juli 2026</td><td>23</td><td>184 h</td><td>172,5 h</td></tr>
           <tr class="highlight"><td><strong>August 2026</strong></td><td><strong>21</strong></td><td><strong>168 h</strong></td><td><strong>157,5 h</strong></td></tr>
@@ -737,16 +777,93 @@ function berechne(){
 
 <hr class="divider"/>
 
-<!-- ════ E2) WIE VIELE STUNDEN HAT EIN MONAT ════ -->
+<!-- ════ E2) MONATSFAKTOR + VARIANTEN + SOLLSTUNDEN (Claude-geprüft, Dez 2026) ════ -->
 <section class="section">
   <div class="container">
-    <h2>Wie viele Stunden hat ein Monat?</h2>
+    <h2>Ist der Monatsfaktor 4,33 oder 4,35 richtig?</h2>
     <p>
-      Ein Monat hat bei einer 40-Stunden-Woche durchschnittlich 173,3 Arbeitsstunden.
-      Bei 37,5 Stunden sind es 163,1 Stunden, bei 39 Stunden 169,7 Stunden und bei
-      32 Stunden 139,2 Stunden. Alle Werte finden Sie in der Tabelle oben – geben Sie
-      Ihre Wochenstunden in den Rechner ein, um Ihre persönlichen Monatsstunden zu berechnen.
+      Der Monatsfaktor bezeichnet die durchschnittliche Anzahl der Wochen pro Monat. Mit ihm lässt sich die vereinbarte Wochenarbeitszeit in durchschnittliche Monatsstunden umrechnen. In der Praxis begegnen Ihnen mehrere Faktoren, die sich leicht unterscheiden.
     </p>
+    <p>
+      <strong>1. Kaufmännischer Faktor 4,3333 (52 ÷ 12):</strong> Der Faktor ergibt sich aus 52 Wochen geteilt durch 12 Monate (entspricht 13 ÷ 3). Die Formel lautet: Wochenstunden × 52 ÷ 12. Für 40 Stunden ergibt das 173,33 Stunden im Monat. Er bildet den rechnerischen Jahresdurchschnitt ab und ist ein üblicher Ansatz für Monatsstunden. Er liegt auch dieser Seite zugrunde.
+    </p>
+    <p>
+      <strong>2. Gerundeter Faktor 4,33:</strong> 4,33 ist die gerundete Schreibweise von 4,3333. Bei 40 Stunden ergibt das 173,2 Stunden. Weil der Faktor bereits gerundet ist, weicht das Ergebnis geringfügig ab.
+    </p>
+    <p>
+      <strong>3. Kalenderfaktor 4,348 (365,25 ÷ 7 ÷ 12 ≈ 4,3482):</strong> Der Kalenderfaktor berücksichtigt, dass ein Jahr im Mittel etwa 52,18 Wochen hat. Seine Herleitung lautet 365,25 ÷ 7 ÷ 12 ≈ 4,3482. Bei 40 Stunden ergeben sich etwa 173,9 Stunden. Der Tarifvertrag für den öffentlichen Dienst (TVöD) verwendet in § 24 Abs. 3 den Divisor 4,348 für die Berechnung des Stundenentgelts. Er wird mit der regelmäßigen Wochenarbeitszeit multipliziert (bei 39 Stunden also 169,57 Stunden).
+    </p>
+    <p>
+      <strong>4. Gerundeter Faktor 4,35:</strong> 4,35 ist ein gerundeter Kalenderwert (365 ÷ 7 ÷ 12 = 4,345 bzw. 4,3482, jeweils gerundet) und kommt in manchen Abrechnungsmodellen vor. Er ist nicht dasselbe wie 52 ÷ 12. Bei 40 Stunden ergibt er 174,0 statt 173,33 Stunden.
+    </p>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Faktor</th><th>Herleitung</th><th>40 h</th><th>37,5 h</th><th>39 h</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>4,3333</td><td>52 ÷ 12</td><td>173,33</td><td>162,5</td><td>169,0</td></tr>
+          <tr><td>4,33</td><td>4,3333 gerundet</td><td>173,2</td><td>162,4</td><td>168,9</td></tr>
+          <tr><td>4,348</td><td>TVöD/TV-L-Divisor</td><td>173,9</td><td>163,1</td><td>169,6</td></tr>
+          <tr><td>4,35</td><td>gerundeter Kalenderwert</td><td>174,0</td><td>163,1</td><td>169,7</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      <strong>Welcher Faktor ist für Ihre Berechnung maßgeblich?</strong> Entscheidend ist die Regelung in Ihrem Arbeits- oder Tarifvertrag. Im öffentlichen Dienst gilt für das Stundenentgelt der tarifliche Divisor 4,348. Ohne abweichende Regelung ist 52 ÷ 12 ein üblicher Ansatz.
+    </p>
+
+    <h2 style="margin-top:40px;">Wie viele Stunden im Monat bei 39, 38,5, 37 und 40 Stunden pro Woche?</h2>
+    <p>
+      Die Werte unten gelten für den Faktor 52 ÷ 12. Die tägliche Arbeitszeit setzt eine gleichmäßige Verteilung auf fünf Tage voraus.
+    </p>
+    <h3>39 Stunden pro Woche</h3>
+    <p>Die durchschnittliche Arbeitszeit beträgt 169,0 Stunden im Monat und 2.028 Stunden im Jahr, das sind 7,8 Stunden pro Tag. Dieses Modell ist überwiegend im öffentlichen Dienst bei Bund und Kommunen (TVöD) verbreitet. Nach dem tariflichen Divisor 4,348 rechnet der TVöD für das Stundenentgelt mit 169,6 Stunden.</p>
+    <h3>38,5 Stunden pro Woche</h3>
+    <p>Das sind durchschnittlich 166,8 Stunden im Monat und 2.002 Stunden im Jahr, bei fünf Tagen 7,7 Stunden täglich (7 Stunden 42 Minuten). Diese Wochenarbeitszeit gilt im TV-L für die Länder (abweichende Regelungen in einzelnen Ländern möglich).</p>
+    <h3>37 Stunden pro Woche</h3>
+    <p>Sie kommen auf 160,3 Stunden im Monat und 1.924 Stunden im Jahr, bei fünf Tagen auf 7,4 Stunden täglich. Ob diese Arbeitszeit als Vollzeit gilt, richtet sich nach Arbeits- bzw. Tarifvertrag.</p>
+    <h3>40 Stunden pro Woche</h3>
+    <p>Das sind durchschnittlich 173,3 Stunden im Monat bzw. 2.080 Stunden im Jahr, bei fünf Tagen 8,0 Stunden täglich. Die 40-Stunden-Woche ist ein verbreitetes Vollzeitmodell in der Privatwirtschaft. Tariflich gelten teils kürzere Zeiten, zum Beispiel 35 Stunden in der Metall- und Elektroindustrie (West) oder 39 Stunden im TVöD.</p>
+    <h3>Was heißt 37,5-Stunden-Woche?</h3>
+    <p>Bei gleichmäßiger Verteilung auf fünf Tage sind das 7,5 Stunden täglich. Die Monatsarbeitszeit berechnet sich so: 37,5 × 52 ÷ 12 = 162,5 Stunden im Monat. Auf das Jahr gerechnet sind das 1.950 Stunden. Diese Wochenarbeitszeit findet sich je nach Region und Tarifvertrag zum Beispiel im Einzelhandel oder in der chemischen Industrie sowie in älteren Vollzeitverträgen. Mit dem gerundeten Faktor 4,35 ergeben sich für dieselbe Wochenarbeitszeit 163,1 Monatsstunden. Prüfen Sie deshalb, welcher Faktor für Ihre Lohnabrechnung oder tarifliche Berechnung gilt.</p>
+
+    <h2 style="margin-top:40px;">Wie viele Stunden hat ein Monat?</h2>
+    <p>Ein Monat hat keine feste Anzahl an Arbeitsstunden. Entscheidend ist, ob Sie den durchschnittlichen Monatswert oder die tatsächliche Sollarbeitszeit eines konkreten Kalendermonats betrachten.</p>
+    <p>Die Sollarbeitszeit ist die vertraglich geschuldete Arbeitszeit eines bestimmten Zeitraums. Bei einer 40-Stunden-Woche beträgt der rechnerische Durchschnitt 173,3 Stunden im Monat. Die tatsächliche Sollarbeitszeit weicht davon ab, weil Monate unterschiedlich viele Arbeitstage und Feiertage haben.</p>
+    <p>Das zeigt sich 2026 besonders deutlich (40 h/Woche, 8 h/Tag, nur bundesweite Feiertage):</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Monat 2026</th><th>Wochentage (Mo–Fr)</th><th>Bundesweite Feiertage auf Mo–Fr</th><th>Arbeitstage</th><th>Sollstunden</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Februar</td><td>20</td><td>–</td><td>20</td><td>160</td></tr>
+          <tr><td>Mai</td><td>21</td><td>1.5., 14.5., 25.5.</td><td>18</td><td>144</td></tr>
+          <tr><td>Juli</td><td>23</td><td>–</td><td>23</td><td>184</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Der Mai 2026 kommt auf nur 144 Sollstunden, der Juli auf 184. Kein einzelner Monat muss dem rechnerischen Durchschnitt entsprechen.</p>
+    <p>Das Feiertagsrecht ist grundsätzlich Landesrecht (Ausnahme: der Tag der Deutschen Einheit). Fronleichnam ist zum Beispiel in Baden-Württemberg, Bayern, Hessen, Nordrhein-Westfalen, Rheinland-Pfalz und im Saarland gesetzlicher Feiertag (teilweise auch in Sachsen und Thüringen), in Berlin nicht. Der Buß- und Bettag ist nur in Sachsen gesetzlicher Feiertag. Die Sollstunden unterscheiden sich daher je nach Bundesland.</p>
+    <p>Für das Gesamtjahr 2026 ergeben sich 261 Wochentage (Montag bis Freitag). Zieht man die bundesweiten Feiertage ab, die auf einen Wochentag fallen (7 von 9; der 3. Oktober und der 26. Dezember liegen 2026 auf einem Samstag), bleiben 254 Arbeitstage. Bei acht Stunden täglich sind das 2.032 Stunden.</p>
+    <p>Nutzen Sie für Ihre konkrete Berechnung den <a href="#rechner" style="color:var(--navy);font-weight:600;">Monatsstunden-Rechner oben auf dieser Seite</a>.</p>
+
+    <h2 style="margin-top:40px;">Wie werden Sollstunden und Stundenlohn berechnet?</h2>
+    <p>Aus einem festen Monatsgehalt ermitteln Sie einen rechnerischen Stundenlohn, indem Sie das Bruttogehalt durch die Monatsstunden teilen.</p>
+    <p>Beispiel: Bei 4.000 € Monatsgehalt und 173,33 Monatsstunden gilt 4.000 € ÷ 173,33 = 23,08 € pro Stunde.</p>
+    <p>Die verwendeten Monatsstunden müssen zur vertraglichen oder tariflichen Berechnungsmethode passen. Zuschläge, Arbeitszeitkonten oder tarifliche Entgeltregeln können hinzukommen.</p>
+    <h3>Minijobs</h3>
+    <p>Die Verdienstgrenze beträgt 2026 603 € monatlich, der gesetzliche Mindestlohn 13,90 € pro Stunde. Das ergibt höchstens rund 43,38 Stunden im Monat zum Mindestlohn. Rechtsgrundlage der dynamischen Geringfügigkeitsgrenze ist § 8 Abs. 1a SGB IV (Mindestlohn × 130 ÷ 3, aufgerundet auf volle Euro).</p>
+    <p>Der Mindestlohn steigt 2027 auf 14,60 €. Weil die Grenze mitwächst (14,60 × 130 ÷ 3 = 632,67, also 633 €), bleibt die mögliche Monatsarbeitszeit bei rund 43,4 Stunden.</p>
+    <h3>Arbeitszeiten dokumentieren</h3>
+    <p>Wenn Sie regelmäßig mehr oder weniger Stunden arbeiten als vereinbart, sollten Sie die Abweichungen dokumentieren. Das Bundesarbeitsgericht hat mit Beschluss vom 13.09.2022 (1 ABR 22/21) festgestellt, dass Arbeitgeber nach § 3 Abs. 2 Nr. 1 ArbSchG zur Einführung eines Systems der Arbeitszeiterfassung verpflichtet sind.</p>
+    <p>Mit dem <a href="https://arbeitszeitrechner365.de/ueberstunden-rechner" style="color:var(--navy);font-weight:600;">Überstunden-Rechner</a> vergleichen Sie geleistete Stunden mit den Sollstunden. Der <a href="https://arbeitszeitrechner365.de/jahresarbeitszeit-rechner" style="color:var(--navy);font-weight:600;">Jahresarbeitszeit-Rechner</a> zeigt die Arbeitszeit über das ganze Kalenderjahr. Für Ruhepausen hilft der <a href="https://arbeitszeitrechner365.de/pausenrechner" style="color:var(--navy);font-weight:600;">Pausenrechner</a>: Nach § 4 ArbZG sind es mindestens 30 Minuten bei mehr als 6 bis 9 Stunden Arbeit und 45 Minuten bei mehr als 9 Stunden.</p>
+    <div class="box box-tip">
+      <strong>Rechtlicher Hinweis</strong>
+      Diese Inhalte dienen der allgemeinen Orientierung und sind keine Rechtsberatung. Im Einzelfall helfen Betriebsrat oder ein Fachanwalt für Arbeitsrecht.
+    </div>
+    <p>Probieren Sie jetzt den kostenlosen <a href="#rechner" style="color:var(--navy);font-weight:600;">Monatsstunden-Rechner oben auf dieser Seite</a> aus. Sie benötigen weder Login noch Download.</p>
   </div>
 </section>
 
@@ -767,15 +884,17 @@ function berechne(){
           <tr><th>Tarifvertrag</th><th>Wochenstunden</th><th>Monatsstunden</th><th>Jahresstunden</th><th>Bereich</th></tr>
         </thead>
         <tbody>
-          <tr><td>TVöD Bund/Kommunen</td><td>39,0 h</td><td>169,7 h</td><td>2.028 h</td><td>Öffentlicher Dienst</td></tr>
-          <tr><td>TV-L / TVöD Länder</td><td>38,5 h</td><td>167,5 h</td><td>2.002 h</td><td>Länderdienst</td></tr>
-          <tr><td>IG Metall (West)</td><td>35,0 h</td><td>152,3 h</td><td>1.820 h</td><td>Metall-/Elektroindustrie</td></tr>
-          <tr><td>ver.di Einzelhandel</td><td>37,5 h</td><td>163,1 h</td><td>1.950 h</td><td>Handel</td></tr>
+          <tr><td>TVöD Bund/Kommunen</td><td>39,0 h</td><td>169,0 h</td><td>2.028 h</td><td>Öffentlicher Dienst</td></tr>
+          <tr><td>TV-L (Länder)</td><td>38,5 h</td><td>166,8 h</td><td>2.002 h</td><td>Länderdienst</td></tr>
+          <tr><td>IG Metall (West)</td><td>35,0 h</td><td>151,7 h</td><td>1.820 h</td><td>Metall-/Elektroindustrie</td></tr>
+          <tr><td>ver.di Einzelhandel</td><td>37,5 h</td><td>162,5 h</td><td>1.950 h</td><td>Handel</td></tr>
           <tr><td>Baugewerbe (BRTV)</td><td>40,0 h</td><td>173,3 h</td><td>2.080 h</td><td>Bau</td></tr>
           <tr><td>Standard (kein TV)</td><td>40,0 h</td><td>173,3 h</td><td>2.080 h</td><td>Privatwirtschaft</td></tr>
         </tbody>
       </table>
     </div>
+
+    <p style="font-size:14px;color:var(--muted);margin-top:12px;">Hinweis: Für das Stundenentgelt nach § 24 Abs. 3 TVöD gilt der Divisor 4,348 – das ergibt 39 h = 169,6 h und 38,5 h = 167,4 h. Die Wochenstunden im Einzelhandel und im Baugewerbe können je nach Region und Tarifvertrag abweichen.</p>
 
     <div class="box box-ok">
       <strong>✅ Wussten Sie schon?</strong>
@@ -798,40 +917,81 @@ function berechne(){
         <summary>Wie viele Arbeitsstunden hat ein Monat bei 40 Stunden Woche?</summary>
         <div class="faq-body">
           Bei einer 40-Stunden-Woche ergeben sich durchschnittlich <strong>173,3 Arbeitsstunden pro Monat</strong>
-          (Formel: 40 × 4,35). Das entspricht ca. 2.080 Jahresstunden (brutto, ohne Feiertage und Urlaub).
+          (Formel: 40 × 52 ÷ 12 = 4,3333). Das entspricht ca. 2.080 Jahresstunden (brutto, ohne Feiertage und Urlaub).
         </div>
       </details>
       <details class="faq">
         <summary>Wie viele Stunden pro Monat bei 37,5 Stunden Woche?</summary>
         <div class="faq-body">
-          37,5 × 4,35 = <strong>163,1 Stunden/Monat</strong>.
-          Mit dem genauen Faktor 4,33 (52 Wochen ÷ 12 Monate) sind es
-          <strong>162,5 Stunden/Monat</strong>. Dieser Wert ist typisch für
-          Verträge im Einzelhandel (ver.di-Tarifvertrag) oder ältere
-          Vollzeit-Verträge. Pro Jahr: ca. 1.950 Jahresstunden.
+          Durchschnittlich <strong>162,5 Stunden</strong> (37,5 × 52 ÷ 12), bei fünf Tagen 7,5 Stunden täglich.
+          Mit dem gerundeten Faktor 4,35 erhalten Sie 163,1 Monatsstunden. Achten Sie auf die vertraglich vereinbarte Methode.
         </div>
       </details>
       <details class="faq">
-        <summary>Woher kommt der Faktor 4,35 bei der Monatsstunden-Berechnung?</summary>
+        <summary>Ist der Monatsfaktor 4,33 oder 4,35 richtig?</summary>
         <div class="faq-body">
-          Der Faktor 4,35 ergibt sich aus 52 Wochen im Jahr ÷ 12 Monate = 4,333...
-          aufgerundet auf 4,35. Er ist der statistische Durchschnittswert für die Anzahl
-          der Wochen pro Monat über ein gesamtes Jahr.
+          Beide kommen in der Praxis vor, beruhen aber auf unterschiedlichen Herleitungen. 4,3333 (= 52 ÷ 12) ist der
+          kaufmännische Durchschnitt, 4,33 ist dessen gerundete Form. 4,35 ist ein gerundeter Kalenderwert.
+          Bei 40 Stunden ergeben sich 173,33 bzw. 174,0 Monatsstunden. Maßgeblich ist die Methode im Arbeits- oder Tarifvertrag.
         </div>
       </details>
       <details class="faq">
         <summary>Wie viele Stunden im Monat bei TVöD (39h Woche)?</summary>
         <div class="faq-body">
-          TVöD Bund/Kommunen: 39 × 4,35 = <strong>169,7 Stunden/Monat</strong>.<br/>
-          TVöD Länder (TV-L): 38,5 × 4,35 = <strong>167,5 Stunden/Monat</strong>.
+          Mit 52 ÷ 12 sind es <strong>169,0 Stunden</strong>. Für das Stundenentgelt verwendet der TVöD nach
+          § 24 Abs. 3 den Divisor 4,348, das ergibt 39 × 4,348 = 169,6 Stunden.
+          Beim TV-L (38,5 h) sind es 38,5 × 4,348 = 167,4 Stunden.
+        </div>
+      </details>
+      <details class="faq">
+        <summary>Sind 160 Stunden im Monat Vollzeit?</summary>
+        <div class="faq-body">
+          Das hängt davon ab. Als Durchschnitt entsprechen 160 Stunden ÷ 4,3333 rund 36,9 Wochenstunden, also etwa einer
+          37-Stunden-Woche. Eine gesetzliche Vollzeit-Grenze gibt es nicht; nach § 2 Abs. 1 TzBfG ist maßgeblich die
+          Arbeitszeit vergleichbarer Vollzeitbeschäftigter. Als konkreter Monat können 160 Stunden 20 Arbeitstagen à
+          8 Stunden entsprechen, im Jahr 2026 etwa dem Februar.
+        </div>
+      </details>
+      <details class="faq">
+        <summary>Was ist die normale Arbeitszeit im Monat?</summary>
+        <div class="faq-body">
+          Das ArbZG schreibt keine monatliche Arbeitszeit vor. § 3 ArbZG begrenzt die werktägliche Arbeitszeit auf
+          8 Stunden und erlaubt eine Verlängerung auf bis zu 10 Stunden, wenn innerhalb von 6 Kalendermonaten oder
+          24 Wochen im Durchschnitt 8 Stunden werktäglich nicht überschritten werden. Die regelmäßige Arbeitszeit
+          ergibt sich aus Arbeits- oder Tarifvertrag. Bei 40 Wochenstunden sind es durchschnittlich 173,3 Monatsstunden.
+          Viele Tarifmodelle liegen zwischen 35 und 40 Wochenstunden.
         </div>
       </details>
       <details class="faq">
         <summary>Wie viele Arbeitstage hat ein Monat 2026?</summary>
         <div class="faq-body">
-          Je nach Monat zwischen <strong>20 und 23 Arbeitstage</strong> (Montag–Freitag).
-          Der Jahresdurchschnitt 2026 liegt bei 261 Werktagen vor Feiertagsabzug.
-          Juli und Dezember 2026 haben je 23 Arbeitstage – den Höchstwert.
+          Bei einer Fünf-Tage-Woche liegen die Monate vor Abzug der Feiertage zwischen <strong>20 und 23 Wochentagen</strong>.
+          Februar hat 20, Mai 21, Juli und Dezember je 23. Nach Abzug der bundesweiten Feiertage hat der Mai nur
+          18 Arbeitstage. Regionale Feiertage kommen je nach Bundesland hinzu.
+        </div>
+      </details>
+      <details class="faq">
+        <summary>Wie berechne ich meine Monatsstunden selbst?</summary>
+        <div class="faq-body">
+          Multiplizieren Sie die vereinbarten Wochenstunden mit 52 und teilen Sie durch 12. Bei 39 Stunden ergibt sich
+          39 × 52 ÷ 12 = <strong>169,0 Stunden</strong>. Das Ergebnis ist ein Durchschnittswert und nicht automatisch
+          die Sollarbeitszeit jedes einzelnen Monats.
+        </div>
+      </details>
+      <details class="faq">
+        <summary>Warum stimmt meine Abrechnung nicht mit dem Monatsdurchschnitt überein?</summary>
+        <div class="faq-body">
+          Die tatsächlichen Sollstunden hängen von der konkreten Verteilung der Arbeitstage, den Feiertagen und den
+          vertraglichen Regelungen ab. Deshalb können Monatsabrechnungen von 173,3 Stunden abweichen. Prüfen Sie, ob
+          Ihr Arbeitgeber mit einem Arbeitszeitkonto oder einer tariflichen Durchschnittsberechnung arbeitet.
+        </div>
+      </details>
+      <details class="faq">
+        <summary>Zählen Feiertage zu den Monatsstunden?</summary>
+        <div class="faq-body">
+          Gesetzliche Feiertage auf einem regulären Arbeitstag mindern die zu leistenden Sollstunden. Das Entgelt dafür
+          wird nach § 2 Abs. 1 EFZG fortgezahlt, es gibt keine Kürzung des Monatsgehalts. Ein Beispiel ist der Mai 2026
+          mit 144 Sollstunden bei 40 Wochenstunden.
         </div>
       </details>
       <details class="faq">
@@ -846,8 +1006,8 @@ function berechne(){
         <summary>Wie viele Stunden hat ein Monat?</summary>
         <div class="faq-body">
           Ein Monat hat bei einer 40-Stunden-Woche durchschnittlich 173,3 Arbeitsstunden.
-          Bei 37,5 Stunden sind es 163,1 Stunden, bei 39 Stunden 169,7 Stunden und bei
-          32 Stunden 139,2 Stunden. Alle Werte finden Sie in der Tabelle oben – geben Sie
+          Bei 37,5 Stunden sind es 162,5 Stunden, bei 39 Stunden 169,0 Stunden und bei
+          32 Stunden 138,7 Stunden. Alle Werte finden Sie in der Tabelle oben – geben Sie
           Ihre Wochenstunden in den Rechner ein, um Ihre persönlichen Monatsstunden zu berechnen.
         </div>
       </details>
@@ -858,7 +1018,7 @@ function berechne(){
       <div class="author-avatar">R</div>
       <div>
         <div class="author-name">Redaktion arbeitszeitrechner365.de</div>
-        <div class="author-creds">Fachlich geprüft · Zuletzt aktualisiert: Oktober 2026</div>
+        <div class="author-creds">Fachlich geprüft · Zuletzt aktualisiert: Dezember 2026</div>
         <div class="author-desc">
           Alle Angaben basieren auf dem deutschen <a href="https://www.gesetze-im-internet.de/arbzg/" target="_blank" rel="noopener" style="color:var(--navy);">Arbeitszeitgesetz (ArbZG)</a>, offiziellen TVöD-Tarifverträgen
           (Stand 2026) und Daten des <a href="https://www.destatis.de" target="_blank" rel="noopener" style="color:var(--navy);">Statistischen Bundesamts (Destatis)</a>. Diese Seite wird regelmäßig
@@ -871,8 +1031,8 @@ function berechne(){
     <div class="box box-tip" style="margin-top:24px;">
       <strong>Zusammenfassung: Monatliche Arbeitszeit berechnen</strong>
       <strong>Monatliche Arbeitszeit berechnen</strong> gelingt mit der einfachen Formel:
-      Wochenstunden × 4,35 = Ø Monatsstunden. Bei 40h/Woche = 173,3 h/Monat,
-      bei 37,5h/Woche = 163,1 h/Monat, bei TVöD 39h = 169,7 h/Monat.
+      Wochenstunden × 52 ÷ 12 = Ø Monatsstunden. Bei 40h/Woche = 173,3 h/Monat,
+      bei 37,5h/Woche = 162,5 h/Monat, bei TVöD 39h = 169,0 h/Monat.
       <a href="#rechner" style="color:#1d4ed8;font-weight:600;">Jetzt Monatsstunden ausrechnen →</a>
     </div>
 
